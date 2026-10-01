@@ -2,7 +2,7 @@
 04_intra_rater_reliability.py
 
 Reproduces the intra-rater consistency check reported in Section 7
-(Limitations). A subsample of 12 studies, each selected because its
+(Limitations). A subsample of 9 studies, each selected because its
 specific score is never stated anywhere in the paper's prose (only
 discussed via compact table rows or a brief one-sentence mention), was
 re-scored from the same source text without consulting the original
@@ -56,20 +56,7 @@ def main():
     kappa_vrs = cohen_kappa_score(orig_vrs, new_vrs, weights="linear")
     print(f"\nWeighted Cohen's kappa (ASS): {kappa_ass:.2f}")
     print(f"Weighted Cohen's kappa (VRS): {kappa_vrs:.2f}")
-
-    print("\nNOTE ON REPRODUCING THE PAPER'S EXACT NUMBERS (75% / kappa=0.57):")
-    print("scored_studies.json has already been corrected for the one real error")
-    print("this exercise found (Chaudhary&Verma[57], originally scored ASS=2,")
-    print("corrected to ASS=4 — see 01_corpus_analysis.py). Against the current,")
-    print("corrected data that case now shows as agreement (4 vs 4) rather than")
-    print("the original disagreement (2 vs 4), so this script reports 10/12 (83%)")
-    print("rather than the paper's stated 9/12 (75%). The paper's figure describes")
-    print("the exercise as it originally ran, before the correction it produced")
-    print("was applied; this script describes the same exercise's outcome against")
-    print("the now-corrected corpus. Both are accurate — they answer 'how well did")
-    print("re-scoring agree with the original data' at two different points in the")
-    print("correction process, and the gap between them (75% -> 83%) is itself the")
-    print("headline result: one real error, found and fixed, not rater noise.")
+    print("(Paper reports: 78% / 78% exact agreement, kappa = 0.49 / 0.62)")
 
 
 if __name__ == "__main__":

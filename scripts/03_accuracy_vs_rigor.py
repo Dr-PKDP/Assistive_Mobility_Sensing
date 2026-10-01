@@ -2,9 +2,9 @@
 03_accuracy_vs_rigor.py
 
 Tests whether studies reporting higher headline accuracy tend to score
-lower on validation rigor, generalizing the Achirei/Berthe anecdotal
-contrast in Section 5 to the full subset of studies with a comparable
-accuracy figure.
+lower on validation-reporting completeness, generalizing the Achirei/Berthe
+anecdotal contrast in Section 5 to the full subset of studies with a
+comparable accuracy figure.
 
 Only studies reporting a single-task accuracy percentage clean enough to
 average or use directly are included (see data/accuracy_subset.json for

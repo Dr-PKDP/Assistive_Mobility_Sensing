@@ -38,8 +38,8 @@ def main():
         ax.annotate(str(count), (a, r), ha="center", va="center", fontsize=9,
                     fontweight="bold", color="white")
 
-    ax.set_xlabel("Architectural Sophistication Score (ASS)")
-    ax.set_ylabel("Validation Rigor Score (VRS)")
+    ax.set_xlabel("Architectural Complexity Score (ASS)")
+    ax.set_ylabel("Validation Reporting Score (VRS)")
     ax.set_xticks([1, 2, 3, 4])
     ax.set_yticks([0, 1, 2, 3, 4])
     ax.set_xlim(0.5, 4.5)
@@ -51,7 +51,7 @@ def main():
     FIGDIR.mkdir(exist_ok=True)
     plt.savefig(FIGDIR / "fig2_ass_vrs_bubble.png", dpi=200, bbox_inches="tight")
     print(f"Figure saved to {FIGDIR / 'fig2_ass_vrs_bubble.png'}")
-    print(f"rho={rho:.4f}, p={p:.4f}  (paper: rho=0.065, p=0.69)")
+    print(f"rho={rho:.4f}, p={p:.4f}  (paper: rho=0.205, p=0.198)")
 
 
 if __name__ == "__main__":
