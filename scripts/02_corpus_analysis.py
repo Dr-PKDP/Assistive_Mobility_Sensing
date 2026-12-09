@@ -96,7 +96,7 @@ def main():
     ]
     assoc = pd.DataFrame(tests)
     assoc["p_holm"] = holm(assoc["p"].to_numpy())
-    assoc.to_csv(RESULTS / "associations.csv", index=False, float_format="%.3f")
+    assoc.to_csv(RESULTS / "associations.csv", index=False, float_format="%.4g")
     print(assoc.round(3).to_string(index=False), "\n")
 
     # Positive control for A1
@@ -110,9 +110,12 @@ def main():
     # Sensitivity analyses
     sens = []
     for cut in (5, 15):
-        n_part = df["participants_total"].fillna(0)
-        u1_alt = np.select([n_part == 0, n_part < cut], [0, 1], 2)
-        sens.append(dict(analysis=f"S1 U1 cut-off {cut}", n=len(df),
+        # U1 keeps four levels (0 none, 1 one to four or not stated, 2 five up to the cut-off,
+        # 3 at or above the cut-off); the baseline cut-off is 10.
+        n_part = df["participants_total"]
+        u1_alt = np.where(n_part.isna(), df["U1"],
+                          np.select([n_part == 0, n_part < 5, n_part < cut], [0, 1, 2], 3))
+        sens.append(dict(analysis=f"S1 U1 top level from {cut} participants", n=len(df),
                          mean_UVR=float(np.mean(u1_alt + df["U2"]))))
     dev = df[df["AIL"] >= 1]
     s2 = association(dev, "ASS", "DVR", "S2 A1 in AIL>=1")
@@ -123,7 +126,7 @@ def main():
         rho, p = stats.spearmanr(sub["ASS"], sub["DVR"])
         sens.append(dict(analysis=f"S3 A1 without {mod}", n=len(sub), rho=rho, p=p))
     sens = pd.DataFrame(sens)
-    sens.to_csv(RESULTS / "sensitivity.csv", index=False, float_format="%.3f")
+    sens.to_csv(RESULTS / "sensitivity.csv", index=False, float_format="%.4g")
     print(sens.round(3).to_string(index=False))
 
 

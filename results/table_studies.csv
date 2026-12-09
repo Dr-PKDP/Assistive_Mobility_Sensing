@@ -1,0 +1,87 @@
+study_id,year,B1,B2,B3,B4,B5,B9,ASS,AIL,D1,D2,D3,D4,DVR,U1,U2,UVR,participants_total,participants_vi
+I0122,2015,"Camera (monocular, stereo or RGB-D)",,"None (bench rig, vehicle-mounted or dataset only)",Audio tone,Desktop or offline processing,2,3.0,3.0,1.0,3.0,2.0,1.0,7.0,1.0,1.0,2.0,,
+I0127,2015,"Camera (monocular, stereo or RGB-D)",,"None (bench rig, vehicle-mounted or dataset only)",Audio tone,Desktop or offline processing,2,3.0,1.0,1.0,3.0,2.0,1.0,7.0,0.0,0.0,0.0,0.0,0.0
+P0099,2015,"Camera (monocular, stereo or RGB-D)",,"Body-worn (head, chest, waist)",Speech,Desktop or offline processing,2,3.0,4.0,1.0,3.0,3.0,2.0,9.0,3.0,1.0,4.0,41.0,3.0
+I0181,2016,"Camera (monocular, stereo or RGB-D)",,"None (bench rig, vehicle-mounted or dataset only)",Not implemented,Desktop or offline processing,0,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+I0202,2016,"Camera (monocular, stereo or RGB-D)",,"None (bench rig, vehicle-mounted or dataset only)",Not implemented,Desktop or offline processing,1,3.0,0.0,1.0,1.0,2.0,3.0,7.0,0.0,0.0,0.0,0.0,0.0
+Rao2016,2016,"Camera (monocular, stereo or RGB-D)",,Handheld or smartphone,Not implemented,Desktop or offline processing,1,3.0,0.0,1.0,1.0,2.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0
+Herghelegiu2017,2017,"Camera (monocular, stereo or RGB-D)",,"Body-worn (head, chest, waist)",Combined,Embedded GPU,2,3.0,1.0,1.0,3.0,2.0,3.0,9.0,0.0,0.0,0.0,0.0,0.0
+I0102,2018,"Camera (monocular, stereo or RGB-D)",,Handheld or smartphone,Combined,Smartphone,2,3.0,1.0,0.0,0.0,2.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0
+I0139,2018,"Camera (monocular, stereo or RGB-D)",,"None (bench rig, vehicle-mounted or dataset only)",Not implemented,Desktop or offline processing,1,2.0,0.0,2.0,0.0,0.0,2.0,4.0,0.0,0.0,0.0,0.0,0.0
+I0149,2018,"Camera (monocular, stereo or RGB-D)",,Handheld or smartphone,Audio tone,Single-board computer,2,2.0,2.0,2.0,1.0,2.0,1.0,6.0,2.0,2.0,4.0,5.0,0.0
+I0157,2018,"Camera (monocular, stereo or RGB-D)",,Glasses,Audio tone,Embedded GPU,2,4.0,1.0,2.0,1.0,1.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0
+Achirei2021,2021,"Camera (monocular, stereo or RGB-D)",,"Body-worn (head, chest, waist)",Combined,Embedded GPU,2,2.0,1.0,2.0,3.0,1.0,3.0,9.0,0.0,0.0,0.0,0.0,0.0
+I0008,2022,"Camera (monocular, stereo or RGB-D)",,Glasses,Combined,Single-board computer,2,2.0,2.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,2.0,,
+I0035,2022,"Camera (monocular, stereo or RGB-D)",,"None (bench rig, vehicle-mounted or dataset only)",Not implemented,Desktop or offline processing,0,3.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+I0067,2022,"Camera (monocular, stereo or RGB-D)",,"None (bench rig, vehicle-mounted or dataset only)",Speech,Not reported,2,2.0,0.0,2.0,0.0,0.0,2.0,4.0,0.0,0.0,0.0,0.0,0.0
+Chung2023,2023,"Camera (monocular, stereo or RGB-D)",,"Body-worn (head, chest, waist)",Vibrotactile,Embedded GPU,1,2.0,1.0,2.0,0.0,0.0,2.0,4.0,0.0,0.0,0.0,0.0,0.0
+I0059,2023,"Camera (monocular, stereo or RGB-D)",,"None (bench rig, vehicle-mounted or dataset only)",Speech,Not reported,2,4.0,1.0,2.0,3.0,2.0,1.0,8.0,0.0,0.0,0.0,0.0,0.0
+I0074,2023,"Camera (monocular, stereo or RGB-D)",Ultrasonic,"Body-worn (head, chest, waist)",Combined,Single-board computer,0,2.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0
+I0002,2024,"Camera (monocular, stereo or RGB-D)",,"None (bench rig, vehicle-mounted or dataset only)",Not implemented,Desktop or offline processing,1,1.0,0.0,1.0,2.0,1.0,0.0,4.0,0.0,0.0,0.0,0.0,0.0
+I0228,2024,"Camera (monocular, stereo or RGB-D)",,"None (bench rig, vehicle-mounted or dataset only)",Not implemented,Desktop or offline processing,2,2.0,0.0,2.0,3.0,2.0,3.0,10.0,0.0,0.0,0.0,0.0,0.0
+Paramarthalingam2024,2024,"Camera (monocular, stereo or RGB-D)",,"None (bench rig, vehicle-mounted or dataset only)",Not implemented,Desktop or offline processing,2,2.0,0.0,2.0,1.0,1.0,2.0,6.0,0.0,0.0,0.0,0.0,0.0
+Chaudhary2025,2025,"Camera (monocular, stereo or RGB-D)",,"None (bench rig, vehicle-mounted or dataset only)",Not implemented,Desktop or offline processing,2,4.0,0.0,2.0,1.0,2.0,2.0,7.0,0.0,0.0,0.0,0.0,0.0
+Hu2025,2025,"Camera (monocular, stereo or RGB-D)",,"None (bench rig, vehicle-mounted or dataset only)",Not implemented,Desktop or offline processing,1,4.0,0.0,1.0,0.0,1.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0
+I0009,2025,"Camera (monocular, stereo or RGB-D)",,Glasses,Speech,Smartphone,0,2.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0
+I0038,2025,"Camera (monocular, stereo or RGB-D)",,"None (bench rig, vehicle-mounted or dataset only)",Speech,Desktop or offline processing,2,2.0,0.0,2.0,0.0,1.0,3.0,6.0,0.0,0.0,0.0,0.0,0.0
+I0057,2025,"Camera (monocular, stereo or RGB-D)",,"Body-worn (head, chest, waist)",Combined,Embedded GPU,2,2.0,3.0,0.0,1.0,2.0,3.0,6.0,3.0,1.0,4.0,10.0,10.0
+I0144,2025,"Camera (monocular, stereo or RGB-D)",,Glasses,Not implemented,Desktop or offline processing,2,2.0,0.0,1.0,3.0,1.0,2.0,7.0,0.0,0.0,0.0,0.0,0.0
+I0201,2025,"Camera (monocular, stereo or RGB-D)",,Handheld or smartphone,Audio tone,Smartphone,2,2.0,1.0,1.0,3.0,1.0,2.0,7.0,0.0,0.0,0.0,0.0,0.0
+Mungdee2025,2025,"Camera (monocular, stereo or RGB-D)",Ultrasonic,Cane,Speech,Single-board computer,2,2.0,1.0,2.0,3.0,2.0,3.0,10.0,0.0,0.0,0.0,0.0,0.0
+Ruan2025,2025,"Camera (monocular, stereo or RGB-D)",,"Body-worn (head, chest, waist)",Combined,Embedded GPU,1,2.0,4.0,1.0,1.0,2.0,3.0,7.0,3.0,2.0,5.0,10.0,10.0
+ArulSelvan2026,2026,"Camera (monocular, stereo or RGB-D)",,"None (bench rig, vehicle-mounted or dataset only)",Speech,Not reported,2,4.0,1.0,0.0,1.0,1.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0
+I0023,2026,"Camera (monocular, stereo or RGB-D)",,Handheld or smartphone,Speech,Smartphone,2,2.0,1.0,2.0,3.0,2.0,3.0,10.0,0.0,0.0,0.0,0.0,0.0
+I0042,2026,"Camera (monocular, stereo or RGB-D)",,Handheld or smartphone,Speech,Desktop or offline processing,2,3.0,4.0,1.0,3.0,3.0,3.0,10.0,3.0,1.0,4.0,24.0,24.0
+I0064,2026,"Camera (monocular, stereo or RGB-D)",,Handheld or smartphone,Combined,Smartphone,1,3.0,2.0,2.0,1.0,1.0,1.0,5.0,1.0,1.0,2.0,,
+I0091,2026,"Camera (monocular, stereo or RGB-D)",,"None (bench rig, vehicle-mounted or dataset only)",Speech,Desktop or offline processing,1,2.0,2.0,1.0,3.0,1.0,3.0,8.0,1.0,1.0,2.0,,
+I0221,2026,"Camera (monocular, stereo or RGB-D)",,Glasses,Speech,Single-board computer,2,2.0,2.0,2.0,3.0,1.0,3.0,9.0,1.0,1.0,2.0,3.0,0.0
+I0056,2020,Infrared or near-infrared laser,Ultrasonic,Cane,Combined,Microcontroller,2,2.0,3.0,1.0,2.0,3.0,2.0,8.0,2.0,1.0,3.0,6.0,6.0
+P0010,2020,Infrared or near-infrared laser,,"Body-worn (head, chest, waist)",Not implemented,Not reported,0,3.0,0.0,1.0,3.0,2.0,2.0,8.0,0.0,0.0,0.0,0.0,0.0
+I0079,2022,Infrared or near-infrared laser,Ultrasonic,Footwear,Speech,Microcontroller,0,1.0,2.0,0.0,1.0,0.0,0.0,1.0,1.0,1.0,2.0,1.0,0.0
+I0116,2025,Infrared or near-infrared laser,,Handheld or smartphone,Not implemented,Desktop or offline processing,0,2.0,0.0,0.0,1.0,1.0,1.0,3.0,0.0,0.0,0.0,0.0,0.0
+Berthe2026,2026,Infrared or near-infrared laser,,Cane,Vibrotactile,Microcontroller,0,3.0,3.0,0.0,3.0,3.0,1.0,7.0,1.0,1.0,2.0,4.0,2.0
+I0154,2026,Infrared or near-infrared laser,,Handheld or smartphone,Not implemented,Not reported,0,2.0,0.0,1.0,2.0,1.0,2.0,6.0,0.0,0.0,0.0,0.0,0.0
+P0023,2014,LiDAR,"Camera (monocular, stereo or RGB-D)","Body-worn (head, chest, waist)",Combined,Desktop or offline processing,2,3.0,1.0,1.0,3.0,3.0,3.0,10.0,0.0,0.0,0.0,0.0,0.0
+BingChun2018,2018,LiDAR,,"Body-worn (head, chest, waist)",Not implemented,Microcontroller,2,1.0,2.0,1.0,3.0,2.0,2.0,8.0,1.0,2.0,3.0,1.0,0.0
+OKeeffe2018,2018,LiDAR,,"None (bench rig, vehicle-mounted or dataset only)",Not implemented,Desktop or offline processing,2,1.0,0.0,0.0,1.0,2.0,0.0,3.0,0.0,0.0,0.0,0.0,0.0
+Busaeed2022,2022,LiDAR,Ultrasonic,Glasses,Combined,Smartphone,2,2.0,2.0,2.0,3.0,1.0,3.0,9.0,1.0,1.0,2.0,4.0,0.0
+Bala2023,2023,LiDAR,"Camera (monocular, stereo or RGB-D)","Body-worn (head, chest, waist)",Combined,Microcontroller,0,1.0,3.0,1.0,1.0,0.0,0.0,2.0,1.0,2.0,3.0,1.0,1.0
+I0032,2025,LiDAR,,Handheld or smartphone,Combined,Not reported,0,2.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+I0034,2014,Ultrasonic,,Cane,Speech,Microcontroller,0,1.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+I0158,2014,Ultrasonic,,Cane,Audio tone,Microcontroller,0,1.0,2.0,1.0,1.0,1.0,0.0,3.0,3.0,1.0,4.0,10.0,0.0
+I0081,2015,Ultrasonic,,Cane,Combined,Microcontroller,2,1.0,2.0,1.0,1.0,1.0,1.0,4.0,2.0,1.0,3.0,8.0,0.0
+I0028,2016,Ultrasonic,,"Body-worn (head, chest, waist)",Combined,Smartphone,0,2.0,2.0,1.0,1.0,1.0,1.0,4.0,3.0,2.0,5.0,10.0,0.0
+I0051,2016,Ultrasonic,"Camera (monocular, stereo or RGB-D)","Body-worn (head, chest, waist)",Combined,Microcontroller,2,2.0,2.0,1.0,3.0,2.0,1.0,7.0,2.0,1.0,3.0,5.0,0.0
+P0025,2016,Ultrasonic,,Cane,Vibrotactile,Single-board computer,0,1.0,3.0,1.0,1.0,1.0,1.0,4.0,2.0,2.0,4.0,9.0,5.0
+Radhika2016,2016,Ultrasonic,Infrared or near-infrared laser,Cane,Combined,Microcontroller,NR,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+I0280,2017,Ultrasonic,,Glasses,Vibrotactile,Microcontroller,2,2.0,2.0,0.0,1.0,2.0,1.0,4.0,1.0,1.0,2.0,,0.0
+Patel2017,2017,Ultrasonic,"Camera (monocular, stereo or RGB-D)",Cane,Combined,Smartphone,NR,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Saquib2017,2017,Ultrasonic,,Cane,Combined,Microcontroller,NR,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+I0183,2018,Ultrasonic,"Camera (monocular, stereo or RGB-D)",Cane,Combined,Microcontroller,0,2.0,1.0,2.0,3.0,0.0,2.0,7.0,0.0,0.0,0.0,0.0,0.0
+Khan2018,2018,Ultrasonic,,Handheld or smartphone,Audio tone,Microcontroller,NR,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Sen2018,2018,Ultrasonic,,"Body-worn (head, chest, waist)",Audio tone,Not reported,NR,2.0,1.0,0.0,1.0,1.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0
+Sharma2018,2018,Ultrasonic,,Cane,Combined,Microcontroller,0,1.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+Singh2018,2018,Ultrasonic,,Cane,Speech,Microcontroller,NR,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Vanitha2018,2018,Ultrasonic,"Camera (monocular, stereo or RGB-D)",Cane,Speech,Single-board computer,NR,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Chun2019,2019,Ultrasonic,,"Body-worn (head, chest, waist)",Not implemented,Not reported,2,2.0,2.0,1.0,3.0,2.0,2.0,8.0,1.0,2.0,3.0,,0.0
+I0005,2019,Ultrasonic,,Handheld or smartphone,Combined,Microcontroller,NR,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+I0043,2019,Ultrasonic,,Cane,Audio tone,Microcontroller,2,1.0,2.0,0.0,1.0,1.0,0.0,2.0,1.0,1.0,2.0,,
+I0068,2019,Ultrasonic,,Cane,Audio tone,Microcontroller,0,1.0,2.0,0.0,1.0,0.0,1.0,2.0,1.0,1.0,2.0,,0.0
+Ray2019,2019,Ultrasonic,,Cane,Speech,Microcontroller,2,2.0,1.0,0.0,3.0,1.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0
+GhanaShyam2020,2020,Ultrasonic,Infrared or near-infrared laser,Cane,Combined,Microcontroller,NR,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Islam2020,2020,Ultrasonic,"Camera (monocular, stereo or RGB-D)",Glasses,Speech,Single-board computer,1,2.0,3.0,2.0,0.0,2.0,2.0,6.0,3.0,1.0,4.0,16.0,16.0
+Phadnis2020,2020,Ultrasonic,,Cane,Speech,Microcontroller,NR,2.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+Yadav2020,2020,Ultrasonic,"Camera (monocular, stereo or RGB-D)",Cane,Speech,Single-board computer,NR,2.0,1.0,0.0,1.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0
+I0045,2021,Ultrasonic,,Cane,Vibrotactile,Microcontroller,2,1.0,2.0,0.0,1.0,2.0,1.0,4.0,1.0,1.0,2.0,,0.0
+I0037,2022,Ultrasonic,"Camera (monocular, stereo or RGB-D)",Cane,Combined,Single-board computer,1,2.0,1.0,0.0,1.0,0.0,2.0,3.0,0.0,0.0,0.0,0.0,0.0
+Thapa2022,2022,Ultrasonic,,Cane,Combined,Single-board computer,0,2.0,1.0,1.0,3.0,0.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0
+I0006,2023,Ultrasonic,,Cane,Combined,Microcontroller,1,1.0,3.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,2.0,1.0,1.0
+Hamed2024,2024,Ultrasonic,"Camera (monocular, stereo or RGB-D)","Body-worn (head, chest, waist)",Speech,Single-board computer,2,2.0,1.0,0.0,3.0,3.0,3.0,9.0,0.0,0.0,0.0,0.0,0.0
+I0069,2024,Ultrasonic,Infrared or near-infrared laser,Cane,Speech,Microcontroller,NR,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+I0174,2024,Ultrasonic,,Footwear,Not implemented,Microcontroller,NR,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+VeeraBabu2024,2024,Ultrasonic,,Cane,Combined,Microcontroller,NR,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+I0014,2025,Ultrasonic,,Footwear,Combined,Microcontroller,0,1.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+I0033,2025,Ultrasonic,,Footwear,Speech,Microcontroller,2,1.0,3.0,1.0,0.0,1.0,1.0,3.0,3.0,1.0,4.0,100.0,100.0
+I0058,2025,Ultrasonic,"Camera (monocular, stereo or RGB-D)",Footwear,Combined,Microcontroller,2,2.0,3.0,0.0,1.0,1.0,1.0,3.0,1.0,1.0,2.0,,
+Silva2025,2025,Ultrasonic,"Camera (monocular, stereo or RGB-D)","Body-worn (head, chest, waist)",Combined,Single-board computer,0,2.0,3.0,0.0,3.0,1.0,1.0,5.0,3.0,1.0,4.0,10.0,5.0
+I0087,2026,Ultrasonic,,"Body-worn (head, chest, waist)",Speech,Microcontroller,0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0

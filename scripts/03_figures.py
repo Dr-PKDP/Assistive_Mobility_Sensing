@@ -13,7 +13,8 @@ plt.rcParams.update({
     "axes.labelcolor": "black", "xtick.color": "black", "ytick.color": "black",
     "axes.edgecolor": "black", "svg.fonttype": "none",
 })
-MODALITIES = ["Ultrasonic", "Infrared or near-infrared laser", "LiDAR", "Camera"]
+MODALITIES = ["Ultrasonic", "Infrared or near-infrared laser", "LiDAR", "Camera (monocular, stereo or RGB-D)"]
+SHORT = ["Ultrasonic", "IR / NIR laser", "LiDAR", "Camera"]
 MOD_COLOURS = ["#4C72B0", "#DD8452", "#55A868", "#C44E52"]
 
 
@@ -56,7 +57,7 @@ def modality_panels(df, path):
     fig, (a, b) = plt.subplots(1, 2, figsize=(7.0, 2.4), gridspec_kw={"width_ratios": [1.6, 1]})
     bottom = np.zeros(len(years))
     for mod, col in zip(MODALITIES, MOD_COLOURS):
-        a.bar(years, counts[mod], bottom=bottom, color=col, edgecolor="black", linewidth=0.4, label=mod)
+        a.bar(years, counts[mod], bottom=bottom, color=col, edgecolor="black", linewidth=0.4, label=SHORT[MODALITIES.index(mod)])
         bottom += counts[mod].to_numpy()
     a.set_xlabel("Publication year")
     a.set_ylabel("Studies")
@@ -69,7 +70,7 @@ def modality_panels(df, path):
         b.barh(range(len(MODALITIES)), ail[level], left=left, color=greys(0.05 + 0.16 * level),
                edgecolor="black", linewidth=0.4, label=f"AIL {level}")
         left += ail[level].to_numpy()
-    b.set_yticks(range(len(MODALITIES)), ["Ultrasonic", "IR / NIR laser", "LiDAR", "Camera"])
+    b.set_yticks(range(len(MODALITIES)), SHORT)
     b.invert_yaxis()
     b.set_xlabel("Studies")
     b.text(-0.42, 1.02, "(b)", transform=b.transAxes, fontweight="bold")

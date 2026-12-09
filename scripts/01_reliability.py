@@ -17,6 +17,9 @@ def main():
     if len(missing):
         print(f"Studies coded by only one rater (excluded here): {list(missing)}")
     a, b = a.loc[shared], b.loc[shared]
+    elig_a, elig_b = a.copy(), b.copy()
+    both = (a[ELIGIBILITY].eq("Yes").all(axis=1)) & (b[ELIGIBILITY].eq("Yes").all(axis=1))
+    a, b = a[both], b[both]
 
     rows = []
     for item, (lo, hi) in ITEMS.items():
@@ -32,10 +35,10 @@ def main():
             ac2_qw=ac2, ac2_lo=a_ci[0], ac2_hi=a_ci[1],
         ))
     for item in ELIGIBILITY:
-        if item in a and item in b:
-            x, y = a[item].astype(str), b[item].astype(str)
+        if item in elig_a and item in elig_b:
+            x, y = elig_a[item].astype(str), elig_b[item].astype(str)
             rows.append(dict(item=item, n=len(x), exact_agreement=np.mean(x == y),
-                             kappa_qw=cohen_kappa_score(x, y)))
+                             kappa_qw=cohen_kappa_score(x, y)))  # unweighted: E1 to E3 are nominal
 
     out = pd.DataFrame(rows)
     RESULTS.mkdir(exist_ok=True)

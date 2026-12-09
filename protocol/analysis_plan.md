@@ -10,7 +10,7 @@ Fixed before the revised coding begins. Any analysis not listed here is reported
 
 ## Reliability (pre-consensus codes)
 
-For ASS, AIL, D1 to D4, U1 and U2: percentage exact agreement, quadratic-weighted Cohen's kappa and Gwet's AC2 with quadratic weights. AC2 is reported because many items are dominated by zero codes, which depresses kappa when agreement is high. 95% confidence intervals come from 5,000 study-level bootstrap resamples. Agreement on the eligibility fields E1 to E3 is reported as percentage agreement and unweighted kappa.
+For ASS, AIL, D1 to D4, U1 and U2: percentage exact agreement, quadratic-weighted Cohen's kappa and Gwet's AC2 with quadratic weights. AC2 is reported because many items are dominated by zero codes, which depresses kappa when agreement is high. 95% confidence intervals come from 5,000 study-level bootstrap resamples. Agreement on the eligibility fields E1 to E3 (nominal) is reported as percentage agreement and unweighted Cohen's kappa, stored in the kappa_qw column of results/reliability.csv.
 
 ## Primary descriptive results (consensus codes)
 
@@ -33,6 +33,6 @@ Before any association is reported as absent, the detection capacity of A1 is es
 
 ## Sensitivity analyses
 
-S1. U1 with alternative participant cut-offs (5 and 15).
+S1. U1 with the top level moved from 10 or more participants to 5 or more and to 15 or more, keeping the four levels of the codebook.
 S2. A1 restricted to studies with AIL of 1 or more.
 S3. A1 with each modality removed in turn.

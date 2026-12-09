@@ -1,6 +1,6 @@
 # Second-stage screening on abstracts
 
-Input: /home/claude/work/search/abstract_screen_input.csv (144 records that passed title screening; every record has its abstract).
+Input: data/search/abstract_screen_input.csv (144 records that passed title screening; every record has its abstract).
 
 Decide Include or Exclude for each record from its title and abstract.
 

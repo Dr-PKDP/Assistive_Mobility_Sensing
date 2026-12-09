@@ -29,10 +29,14 @@ def load_ratings(name):
     """Read a ratings file and check every scored code against its range."""
     df = pd.read_csv(DATA / f"ratings_{name}.csv", dtype={"study_id": str})
     df = df.set_index("study_id").sort_index()
+    if name == "consensus":
+        df = df[df[ELIGIBILITY].eq("Yes").all(axis=1)].copy()
     for item, (lo, hi) in ITEMS.items():
         bad = df[(df[item] < lo) | (df[item] > hi)]
         if len(bad):
             raise ValueError(f"{name}: {item} out of range for {list(bad.index)}")
+    for col in ("participants_total", "participants_vi", "trials_per_participant"):
+        df[col] = pd.to_numeric(df[col], errors="coerce")
     df["DVR"] = df[DVR_ITEMS].sum(axis=1)
     df["UVR"] = df[UVR_ITEMS].sum(axis=1)
     return df
