@@ -1,0 +1,68 @@
+# Coding manual for the study-level assessment
+
+Each included study is coded independently by two raters from its full text. Raters record the page, section, table or figure supporting every scored item. A code is assigned only from what the study reports; information from other papers by the same group is not used unless the study cites it as the source of the reported evaluation. A rater who is an author of a study does not code that study, and a third rater codes it in that rater's place.
+
+## Part A. Eligibility confirmation
+
+| Field | Values | Rule |
+|---|---|---|
+| E1 Ground-plane function | Yes / No | Yes if the study implements or evaluates detection of at least one ground-plane hazard (pothole, bump, depression, drop-off, step-down, curb, uneven surface). Detection of frontal or overhead obstacles alone is No. |
+| E2 Stated user population | Yes / No | Yes if the study states that the system is designed for blind or visually impaired pedestrians. |
+| E3 Primary study | Yes / No | Yes if the study reports its own system or its own evaluation. Reviews and position papers are No. |
+
+A study is retained when E1, E2 and E3 are all Yes. Disagreement on any eligibility field is resolved before scoring.
+
+## Part B. Descriptive extraction (not scored)
+
+| Field | Values |
+|---|---|
+| B1 Primary sensing modality | Ultrasonic; Infrared or near-infrared laser; LiDAR; Camera (monocular, stereo or RGB-D) |
+| B2 Secondary modality | Same list, or None |
+| B3 Form factor | Cane; Body-worn (head, chest, waist); Footwear; Handheld or smartphone; Glasses; None (bench rig, vehicle-mounted or dataset only) |
+| B4 User output channel | Audio tone; Speech; Vibrotactile; Combined; Not implemented |
+| B5 Processing platform | Microcontroller; Single-board computer; Embedded GPU; Smartphone; Desktop or offline processing; Not reported |
+| B6 Component cost | Value as reported (currency and year), or NR |
+| B7 Power draw or battery life | Value as reported, or NR |
+| B8 Processing latency or frame rate | Value as reported, or NR |
+| B9 Scene complexity of the evaluation | 0 controlled setting with a single prepared surface; 1 one real pedestrian environment; 2 several real environments, or a real environment with pedestrians, clutter or mixed surfaces; NR if no evaluation |
+| B10 Conditions tested | Free text listing every lighting, weather and surface condition under which performance is reported |
+
+## Part C. Architecture level (ASS, 1 to 4)
+
+Assign the highest level that the detection pipeline reaches.
+
+| Level | Definition | Decision rule |
+|---|---|---|
+| 1 | Threshold or raw-reading ranging | One or more range sensors, each compared with a fixed threshold. Several sensors aimed at different zones remain level 1 unless their readings are combined by an explicit rule or estimator. |
+| 2 | Fusion or standard learned detector | Readings from two or more sensors combined by a stated rule, filter or estimator; or a standard classifier or single-stage detector applied as published. |
+| 3 | Geometric reconstruction or engineered optics | Plane fitting, point-cloud or depth-map reconstruction, disparity-based ground modelling, SLAM, or purpose-designed triangulation optics. |
+| 4 | Added learned module | An attention, Transformer, shape-prior or other learned module added to a base detector and evaluated as a contribution. |
+
+## Part D. Detection-level validation reporting (D1 to D4)
+
+These items describe how completely the study reports the evaluation of hazard detection, irrespective of whether a person used the device.
+
+| Item | 0 | 1 | 2 | 3 |
+|---|---|---|---|---|
+| D1 Test sample | No count of test trials, images or hazard encounters | A count is reported | A count is reported and the test data are stated to be separate from the data used to develop or tune the method | |
+| D2 Hazard characterisation | Hazards described only generically | Hazard types distinguished (for example pothole, bump, step, curb) | Physical dimensions of the test hazards reported (depth, height or width) | Performance reported separately by hazard type or dimension |
+| D3 Test conditions | Not reported | Setting reported (laboratory, indoor, outdoor) | Lighting, weather or surface conditions specified | Performance reported under at least one adverse condition (low light, rain or wet surface, direct sunlight, clutter) together with a reference condition |
+| D4 Error reporting | No quantitative performance | One pooled figure (accuracy, success rate or mAP) | Missed detections and false alarms reported separately (precision and recall, TPR and FPR, or counts) | As 2, with detection distance, warning time or latency |
+
+## Part E. User-level evidence (AIL, U1, U2)
+
+| Item | 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| AIL Assistive integration level | Detection method or sensor evaluated without a device intended for a pedestrian | Implemented in a device prototype with a user output channel; no human trial | Device trialled by sighted or blindfolded participants, or by the developers | Device trialled by visually impaired participants | As 3, with a comparison condition (white cane alone, device switched off, or another aid) |
+| U1 Participants in the human trial | No human trial | Number of participants not stated, or 1 to 4 | 5 to 9 | 10 or more | |
+| U2 Repetition | No human trial | One trial per participant or not stated | Repeated trials per participant reported | | |
+
+Also extracted: total participants (n), visually impaired participants (n), trials per participant.
+
+## Scores used in analysis
+
+DVR (detection-level validation reporting) is the sum of D1 to D4 (range 0 to 11). UVR (user-level validation reporting) is the sum of U1 and U2 (range 0 to 5). AIL is analysed as an ordinal variable on its own. Item-level distributions are the primary result; sums are secondary.
+
+## Consensus
+
+After independent coding, the two raters compare codes item by item. Each disagreement is settled by returning to the cited page; unresolved items go to a third rater. Pre-consensus codes are kept unchanged for the reliability analysis.
