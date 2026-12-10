@@ -1,8 +1,8 @@
 analysis,n,mean_UVR,rho,ci_lo,ci_hi,p
-S1 U1 top level from 5 participants,90,1.178,,,,
-S1 U1 top level from 15 participants,90,1.067,,,,
-S2 A1 in AIL>=1,72,,0.6468,0.494,0.7655,8.339e-10
-"S3 A1 without Camera (monocular, stereo or RGB-D)",53,,0.7064,,,3.426e-09
-S3 A1 without Infrared or near-infrared laser,84,,0.5405,,,1.114e-07
-S3 A1 without LiDAR,83,,0.5755,,,1.258e-08
-S3 A1 without Ultrasonic,50,,0.1057,,,0.4649
+S1 U1 top level from 5 participants,113,1.239,,,,
+S1 U1 top level from 15 participants,113,1.142,,,,
+S2 A1 in AIL>=1,94,,0.6468,0.5126,0.7537,1.895e-12
+"S3 A1 without Camera (monocular, stereo or RGB-D)",73,,0.67,0.5197,0.7871,9.033e-11
+S3 A1 without Infrared or near-infrared laser,103,,0.5649,0.4106,0.6933,5.112e-10
+S3 A1 without LiDAR,101,,0.6024,0.4554,0.7248,2.66e-11
+S3 A1 without Ultrasonic,62,,0.2588,0.01391,0.4854,0.04227

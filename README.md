@@ -14,9 +14,10 @@ protocol/
   analysis_plan.md     Analyses fixed before coding, including the positive control
   rater_instructions.md Instructions given to each independent coder
 data/
-  search/              Search strings and log, retrieved records, screening decisions of the two
-                       screeners at title and abstract level, screening protocols, and the list of
-                       reports that could not be retrieved
+  search/              Search strings and log (IEEE Xplore, PubMed, OpenAlex), retrieved records,
+                       screening decisions of the two screeners at title and abstract level,
+                       screening protocols, the list of reports without a retrievable full text and
+                       the report excluded because its full text is not in English
   coding_raw/          Batch files written by each coder and by the third coder (adjudication)
   studies.csv          Included studies with full reference and publication year
   ratings_template.csv Column layout for a rater's codes

@@ -142,7 +142,8 @@ def main():
     for mod in sorted(df["B1"].unique()):
         sub = df[df["B1"] != mod]
         rho, p = stats.spearmanr(sub["ASS"], sub["DVR"])
-        sens.append(dict(analysis=f"S3 A1 without {mod}", n=len(sub), rho=rho, p=p))
+        lo, hi = bootstrap_ci(spearman, [sub["ASS"].to_numpy(), sub["DVR"].to_numpy()], n_boot=10000, seed=3)
+        sens.append(dict(analysis=f"S3 A1 without {mod}", n=len(sub), rho=rho, ci_lo=lo, ci_hi=hi, p=p))
     sens = pd.DataFrame(sens)
     sens.to_csv(RESULTS / "sensitivity.csv", index=False, float_format="%.4g")
     print(sens.round(3).to_string(index=False))

@@ -1,6 +1,6 @@
 # Second-stage screening on abstracts
 
-Input: data/search/abstract_screen_input.csv (144 records that passed title screening; every record has its abstract).
+Input: the records that passed title screening and carry an abstract (144 records from IEEE Xplore and PubMed in the first batch and 103 records from OpenAlex in the second batch, 247 in all; every record has its abstract).
 
 Decide Include or Exclude for each record from its title and abstract.
 
@@ -11,6 +11,8 @@ Exclude with a reason code when:
 - X2 the population is not blind or visually impaired pedestrians;
 - X3 not a primary study (review, survey, perspective);
 - X4 vehicular, UAV or road-maintenance pothole detection;
+- X5 the full text is not in English (a record with an English abstract and a full text in another language);
+- X7 the record repeats the system and results of a study already in the corpus, or is a compilation of such studies;
 - X8 a study of the unaided long cane or of human perception with no sensing system (e.g. cane length, cane shaft properties, hazard visibility to low-vision observers).
 
 Write a CSV with columns record_id, decision (Include/Exclude), reason, note (at most 15 words, quoting the ground-plane term found when including). Cover every record exactly once. Work independently: do not open any other abs_screen_*.csv file or the earlier screen_*.csv files.

@@ -1,6 +1,6 @@
-modality,n,year_median,ASS_median,AIL_median,DVR_median,UVR_median,cost_reported,power_reported,latency_reported,vi_trial,"B3:None (bench rig, vehicle-mounted or dataset only)","B3:Body-worn (head, chest, waist)",B3:Handheld or smartphone,B3:Glasses,B3:Cane,B4:Speech,B4:Not implemented,B4:Combined,B4:Audio tone,B4:Vibrotactile,B5:Desktop or offline processing,B5:Embedded GPU,B5:Single-board computer,B5:Smartphone,B5:Not reported,B9:2,B9:1,B9:0,B3:Footwear,B5:Microcontroller,B9:NR
-"Camera (monocular, stereo or RGB-D)",37,2023.0,2.0,1.0,6.0,0.0,0,4,22,6,16.0,8,7,5.0,1.0,11.0,11,8,6.0,1.0,17.0,6.0,6.0,5.0,3,24,9.0,4,0.0,0.0,0.0
-Infrared or near-infrared laser,6,2023.5,2.0,1.0,6.5,1.0,1,2,1,2,0.0,1,2,0.0,2.0,1.0,3,1,0.0,1.0,1.0,0.0,0.0,0.0,2,1,0.0,5,1.0,3.0,0.0
-LiDAR,7,2022.0,2.0,1.0,6.0,0.0,2,2,4,1,2.0,3,1,1.0,0.0,0.0,3,4,0.0,0.0,2.0,0.0,1.0,1.0,1,5,0.0,2,0.0,2.0,0.0
-Ultrasonic,40,2019.0,1.0,1.0,2.0,0.0,6,8,8,6,0.0,7,2,2.0,25.0,11.0,2,18,5.0,4.0,0.0,0.0,8.0,2.0,2,10,4.0,11,4.0,28.0,15.0
-All,90,2021.0,2.0,1.0,4.0,0.0,9,16,35,15,18.0,19,12,8.0,28.0,23.0,19,31,11.0,6.0,20.0,6.0,15.0,8.0,8,40,13.0,22,5.0,33.0,15.0
+modality,n,year_median,ASS_median,AIL_median,DVR_median,UVR_median,cost_reported,power_reported,latency_reported,vi_trial,"B3:None (bench rig, vehicle-mounted or dataset only)","B3:Body-worn (head, chest, waist)",B3:Handheld or smartphone,B3:Glasses,B3:Cane,B4:Not implemented,B4:Speech,B4:Combined,B4:Audio tone,B4:Vibrotactile,B5:Desktop or offline processing,B5:Single-board computer,B5:Embedded GPU,B5:Smartphone,B5:Not reported,B9:2,B9:1,B9:0,B3:Footwear,B5:Microcontroller,B9:NR
+"Camera (monocular, stereo or RGB-D)",40,2023.5,2.5,1.0,6.5,0.0,0,5,24,8,17.0,9,7,6.0,1.0,12,11,10,6.0,1,18.0,7.0,6.0,5.0,4,27,9.0,4,0.0,0.0,0.0
+Infrared or near-infrared laser,10,2022.5,2.0,1.5,4.5,1.0,3,4,2,3,0.0,1,2,0.0,5.0,3,2,3,0.0,2,1.0,0.0,0.0,0.0,3,3,1.0,5,2.0,6.0,1.0
+LiDAR,12,2022.5,2.0,2.0,6.0,2.5,2,2,6,1,2.0,6,3,1.0,0.0,3,2,6,0.0,1,2.0,1.0,0.0,4.0,1,10,0.0,2,0.0,4.0,0.0
+Ultrasonic,51,2020.0,1.0,1.0,2.0,0.0,8,9,10,7,0.0,10,2,2.0,32.0,2,14,23,7.0,5,0.0,10.0,0.0,2.0,2,14,4.0,14,5.0,37.0,19.0
+All,113,2022.0,2.0,1.0,4.0,0.0,13,20,42,19,19.0,26,14,9.0,38.0,20,29,42,13.0,9,21.0,18.0,6.0,11.0,10,54,14.0,25,7.0,47.0,20.0
