@@ -32,11 +32,11 @@
 <line x1="170.0" y1="226" x2="170.0" y2="254" stroke="black" stroke-width="1" marker-end="url(#a)"/>
 <rect x="350" y="254" width="250" height="40" fill="white" stroke="black" stroke-width="1"/>
 <text x="475.0" y="271.0" text-anchor="middle" font-weight="bold">Reports not retrieved</text>
-<text x="475.0" y="284.0" text-anchor="middle">(n = 6)</text>
+<text x="475.0" y="284.0" text-anchor="middle">(n = 2)</text>
 <line x1="320" y1="274" x2="350" y2="274" stroke="black" stroke-width="1" marker-end="url(#a)"/>
 <rect x="20" y="322" width="300" height="40" fill="white" stroke="black" stroke-width="1"/>
 <text x="170.0" y="339.0" text-anchor="middle" font-weight="bold">Reports assessed for eligibility</text>
-<text x="170.0" y="352.0" text-anchor="middle">(n = 119)</text>
+<text x="170.0" y="352.0" text-anchor="middle">(n = 123)</text>
 <line x1="170.0" y1="294" x2="170.0" y2="322" stroke="black" stroke-width="1" marker-end="url(#a)"/>
 <rect x="350" y="322" width="250" height="76" fill="white" stroke="black" stroke-width="1"/>
 <text x="475.0" y="344.0" text-anchor="middle" font-weight="bold">Reports excluded (n = 33)</text>
@@ -46,6 +46,6 @@
 <line x1="320" y1="342" x2="350" y2="342" stroke="black" stroke-width="1" marker-end="url(#a)"/>
 <rect x="20" y="420" width="300" height="40" fill="white" stroke="black" stroke-width="1"/>
 <text x="170.0" y="437.0" text-anchor="middle" font-weight="bold">Studies included in the review</text>
-<text x="170.0" y="450.0" text-anchor="middle">(n = 86)</text>
+<text x="170.0" y="450.0" text-anchor="middle">(n = 90)</text>
 <line x1="170.0" y1="362" x2="170.0" y2="420" stroke="black" stroke-width="1" marker-end="url(#a)"/>
 </svg>

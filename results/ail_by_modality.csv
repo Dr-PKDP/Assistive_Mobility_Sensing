@@ -1,6 +1,6 @@
 B1,0.0,1.0,2.0,3.0,4.0,All
-"Camera (monocular, stereo or RGB-D)",13,13,5,2,3,36
+"Camera (monocular, stereo or RGB-D)",13,13,5,2,4,37
 Infrared or near-infrared laser,3,0,1,2,0,6
-LiDAR,1,2,2,1,0,6
-Ultrasonic,0,23,9,6,0,38
-All,17,38,17,11,3,86
+LiDAR,2,2,2,1,0,7
+Ultrasonic,0,24,10,6,0,40
+All,18,39,18,11,4,90
