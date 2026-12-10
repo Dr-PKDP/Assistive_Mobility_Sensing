@@ -27,10 +27,10 @@ def arrow(x1, y1, x2, y2):
 
 
 LX, LW, RX, RW = 20, 300, 350, 250
-ident = g("Records identified: IEEE") + g("Records identified: PubMed") + g("Records identified: previous")
+ident = g("Records identified: IEEE") + g("Records identified: PubMed") + g("Records identified: earlier")
 box(LX, 10, LW, 62, ["Records identified", f"IEEE Xplore (n = {g('Records identified: IEEE')})",
                      f"PubMed (n = {g('Records identified: PubMed')})",
-                     f"Previous version of the review (n = {g('Records identified: previous')})"], True)
+                     f"Reports from earlier searches (n = {g('Records identified: earlier')})"], True)
 box(RX, 10, RW, 62, ["Duplicates removed", f"(n = {g('Duplicate')})"], True)
 arrow(LX + LW, 41, RX, 41)
 box(LX, 100, LW, 40, ["Records screened on title and abstract", f"(n = {g('Records screened')})"], True)
@@ -38,7 +38,7 @@ arrow(LX + LW / 2, 72, LX + LW / 2, 100)
 box(RX, 100, RW, 40, ["Excluded on title and abstract", f"(n = {g('Records excluded at title')})"], True)
 arrow(LX + LW, 120, RX, 120)
 box(LX, 168, LW, 58, ["Records screened on abstract", f"(n = {g('Records assessed at abstract')})",
-                      f"Previous-version records passed directly (n = {g('Previous-version')})"], True)
+                      f"Earlier-search records passed directly (n = {g('Earlier-search')})"], True)
 arrow(LX + LW / 2, 140, LX + LW / 2, 168)
 box(RX, 168, RW, 40, ["Excluded on abstract", f"(n = {g('Records excluded at abstract')})"], True)
 arrow(LX + LW, 188, RX, 188)
@@ -57,5 +57,5 @@ box(LX, 420, LW, 40, ["Studies included in the review", f"(n = {g('Studies inclu
 arrow(LX + LW / 2, 362, LX + LW / 2, 420)
 parts.append("</svg>")
 FIGURES.mkdir(exist_ok=True)
-(FIGURES / "fig_prisma_flow.svg").write_text("\n".join(parts))
+(FIGURES / "fig1_prisma_flow.svg").write_text("\n".join(parts))
 print("saved", ident)

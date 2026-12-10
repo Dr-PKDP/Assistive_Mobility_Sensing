@@ -35,23 +35,34 @@ def holm(pvals):
     return adj
 
 
-def positive_control(x, y, latent=(0, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7), reps=2000):
-    """Detection rate of the Spearman test when an association of known size is
-    planted in data that keep the observed marginal distributions of x and y."""
-    x_sorted, y_sorted = np.sort(x), np.sort(y)
-    n = len(x)
+def plant(x_sorted, y_sorted, r, n):
+    zx = RNG.standard_normal(n)
+    zy = r * zx + np.sqrt(1 - r * r) * RNG.standard_normal(n)
+    xs = x_sorted[stats.rankdata(zx, "ordinal").astype(int) - 1]
+    ys = y_sorted[stats.rankdata(zy, "ordinal").astype(int) - 1]
+    return xs, ys
+
+
+def positive_control(df, tests, observed_p, latent=tuple(np.round(np.arange(0, 0.81, 0.05), 2)), reps=2000):
+    """For each planned test, detection rate of the Spearman test when an association of
+    known size is planted in data that keep the observed marginal distributions of the two
+    variables. A planted association counts as detected when the Holm-adjusted p-value of
+    that test, computed with the other four tests at their observed p-values, is below 0.05."""
     rows = []
-    for r in latent:
-        hits, rhos = 0, []
-        for _ in range(reps):
-            zx = RNG.standard_normal(n)
-            zy = r * zx + np.sqrt(1 - r * r) * RNG.standard_normal(n)
-            xs = x_sorted[stats.rankdata(zx, "ordinal").astype(int) - 1]
-            ys = y_sorted[stats.rankdata(zy, "ordinal").astype(int) - 1]
-            rho, p = stats.spearmanr(xs, ys)
-            rhos.append(rho)
-            hits += p < 0.05
-        rows.append(dict(latent_r=r, mean_observed_rho=np.mean(rhos), detection_rate=hits / reps))
+    for k, (label, xc, yc) in enumerate(tests):
+        x_sorted, y_sorted = np.sort(df[xc].to_numpy()), np.sort(df[yc].to_numpy())
+        n = len(df)
+        for r in latent:
+            hits, rhos = 0, []
+            for _ in range(reps):
+                xs, ys = plant(x_sorted, y_sorted, r, n)
+                rho, p = stats.spearmanr(xs, ys)
+                pv = np.array(observed_p, dtype=float)
+                pv[k] = p
+                hits += holm(pv)[k] < 0.05
+                rhos.append(rho)
+            rows.append(dict(test=label, latent_r=r, mean_observed_rho=np.mean(rhos),
+                             detection_rate=hits / reps))
     return pd.DataFrame(rows)
 
 
@@ -99,13 +110,20 @@ def main():
     assoc.to_csv(RESULTS / "associations.csv", index=False, float_format="%.4g")
     print(assoc.round(3).to_string(index=False), "\n")
 
-    # Positive control for A1
-    pc = positive_control(df["ASS"].to_numpy(), df["DVR"].to_numpy())
+    # Positive control for each planned test
+    plan = [("A1 ASS vs DVR", "ASS", "DVR"), ("A2 ASS vs AIL", "ASS", "AIL"),
+            ("A3a year vs ASS", "year", "ASS"), ("A3b year vs DVR", "year", "DVR"),
+            ("A3c year vs AIL", "year", "AIL")]
+    pc = positive_control(df, plan, assoc["p"].to_numpy())
     pc.to_csv(RESULTS / "positive_control.csv", index=False, float_format="%.3f")
-    detectable = pc.loc[pc["detection_rate"] >= 0.8, "mean_observed_rho"]
-    print(pc.round(2).to_string(index=False))
-    if len(detectable):
-        print(f"Smallest observed rho detected in >=80% of replicates: {detectable.min():.2f}\n")
+    for label, grp_pc in pc.groupby("test", sort=False):
+        ok = grp_pc[grp_pc["detection_rate"] >= 0.8]
+        if len(ok):
+            print(f"{label}: smallest planted association detected in >=80% of replicates: "
+                  f"latent r {ok['latent_r'].min():.2f}, mean observed rho {ok['mean_observed_rho'].iloc[0]:.3f}")
+        else:
+            print(f"{label}: no planted association reached 80% detection")
+    print()
 
     # Sensitivity analyses
     sens = []

@@ -1,4 +1,4 @@
-"""Studies by primary sensing modality and architecture level. Saves figures/fig_architecture_matrix.svg."""
+"""Studies by primary sensing modality and architecture level. Saves figures/fig2_architecture_matrix.svg."""
 import matplotlib
 
 matplotlib.use("Agg")
@@ -13,7 +13,7 @@ plt.rcParams.update({
     "axes.edgecolor": "black", "svg.fonttype": "none",
 })
 MODALITIES = ["Ultrasonic", "Infrared or near-infrared laser", "LiDAR", "Camera (monocular, stereo or RGB-D)"]
-SHORT = ["Ultrasonic", "IR / NIR laser", "LiDAR", "Camera"]
+SHORT = ["Ultrasonic", "Infrared laser", "LiDAR", "Camera"]
 LEVELS = ["1  Threshold\nranging", "2  Fusion or\nstandard learned\ndetector",
           "3  Geometric\nreconstruction or\nengineered optics", "4  Added learned\nmodule"]
 
@@ -41,7 +41,7 @@ def main():
     for s in ax.spines.values():
         s.set_visible(False)
     fig.tight_layout()
-    fig.savefig(FIGURES / "fig_architecture_matrix.svg")
+    fig.savefig(FIGURES / "fig2_architecture_matrix.svg")
 
 
 if __name__ == "__main__":

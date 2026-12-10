@@ -14,7 +14,7 @@ plt.rcParams.update({
     "axes.edgecolor": "black", "svg.fonttype": "none",
 })
 MODALITIES = ["Ultrasonic", "Infrared or near-infrared laser", "LiDAR", "Camera (monocular, stereo or RGB-D)"]
-SHORT = ["Ultrasonic", "IR / NIR laser", "LiDAR", "Camera"]
+SHORT = ["Ultrasonic", "Infrared laser", "LiDAR", "Camera"]
 MOD_COLOURS = ["#4C72B0", "#DD8452", "#55A868", "#C44E52"]
 
 
@@ -89,8 +89,8 @@ def modality_panels(df, path):
 def main():
     FIGURES.mkdir(exist_ok=True)
     df = load_ratings("consensus").join(load_studies()[["year"]])
-    item_profile(df, FIGURES / "fig2_item_profile.svg")
-    modality_panels(df, FIGURES / "fig3_modality_year_integration.svg")
+    item_profile(df, FIGURES / "fig3_item_profile.svg")
+    modality_panels(df, FIGURES / "fig4_modality_year_integration.svg")
     print("Saved figures to", FIGURES)
 
 

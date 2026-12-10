@@ -42,7 +42,7 @@ def main():
 
     out = pd.DataFrame(rows)
     RESULTS.mkdir(exist_ok=True)
-    out.to_csv(RESULTS / "reliability.csv", index=False, float_format="%.3f")
+    out.to_csv(RESULTS / "reliability.csv", index=False, float_format="%.4f")
     print(out.round(2).to_string(index=False))
 
 

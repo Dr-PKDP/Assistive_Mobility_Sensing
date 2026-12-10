@@ -31,6 +31,8 @@ Holm correction is applied across A1 to A3 (five tests).
 
 Before any association is reported as absent, the detection capacity of A1 is estimated on the observed marginal distributions of ASS and DVR. Synthetic data sets are generated with a Gaussian copula at latent correlations of 0 to 0.7, mapped onto the observed ranks of each variable, and the proportion of 2,000 replicates with p < 0.05 is recorded at each level. The smallest observed correlation detected in at least 80% of replicates is reported with A1. An absence of association is stated only as an upper bound on its size.
 
+Amendment of December 2026: the control is run for each of the five planned tests (A1, A2, A3a, A3b, A3c) on that test's own pair of variables, at latent correlations of 0 to 0.8 in steps of 0.05. A planted association counts as detected when the Holm-adjusted p-value of the test, with the other four tests held at their observed p-values, is below 0.05.
+
 ## Sensitivity analyses
 
 S1. U1 with the top level moved from 10 or more participants to 5 or more and to 15 or more, keeping the four levels of the codebook.

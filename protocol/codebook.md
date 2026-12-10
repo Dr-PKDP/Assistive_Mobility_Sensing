@@ -1,6 +1,6 @@
 # Coding manual for the study-level assessment
 
-Each included study is coded independently by two raters from its full text. Raters record the page, section, table or figure supporting every scored item. A code is assigned only from what the study reports; information from other papers by the same group is not used unless the study cites it as the source of the reported evaluation. A rater who is an author of a study does not code that study, and a third rater codes it in that rater's place.
+Each included study is coded independently by two raters from its full text. Raters record the page, section, table or figure supporting every scored item. A code is assigned only from what the study reports; information from other papers by the same group is not used unless the study cites it as the source of the reported evaluation. The raters are separate sessions of a large language model that receive this manual and the text of each study and have no access to each other's codes; none of them is an author of a study. A third session settles disagreements.
 
 ## Part A. Eligibility confirmation
 
@@ -18,7 +18,7 @@ A study is retained when E1, E2 and E3 are all Yes. Disagreement on any eligibil
 |---|---|
 | B1 Primary sensing modality | Ultrasonic; Infrared or near-infrared laser; LiDAR; Camera (monocular, stereo or RGB-D) |
 | B2 Secondary modality | Same list, or None |
-| B3 Form factor | Cane; Body-worn (head, chest, waist); Footwear; Handheld or smartphone; Glasses; None (bench rig, vehicle-mounted or dataset only) |
+| B3 Form factor | Cane; Body-worn (head, chest, waist); Footwear; Handheld or smartphone; Glasses; None (bench rig, vehicle-mounted or dataset only) | None is assigned when no cane, body, handheld, glasses or footwear mounting is described, including bench rigs, vehicle mounts, image datasets, rollators and studies that do not state a mount. |
 | B4 User output channel | Audio tone; Speech; Vibrotactile; Combined; Not implemented |
 | B5 Processing platform | Microcontroller; Single-board computer; Embedded GPU; Smartphone; Desktop or offline processing; Not reported |
 | B6 Component cost | Value as reported (currency and year), or NR |
@@ -53,11 +53,17 @@ These items describe how completely the study reports the evaluation of hazard d
 
 | Item | 0 | 1 | 2 | 3 | 4 |
 |---|---|---|---|---|---|
-| AIL Assistive integration level | Detection method or sensor evaluated without a device intended for a pedestrian | Implemented in a device prototype with a user output channel; no human trial | Device trialled by sighted or blindfolded participants, or by the developers | Device trialled by visually impaired participants | As 3, with a comparison condition (white cane alone, device switched off, or another aid) |
+| AIL Assistive integration level | Detection method or sensor evaluated without a device intended for a pedestrian | Device prototype intended for a pedestrian; no human trial | Device trialled by sighted or blindfolded participants, or by the developers | Device trialled by visually impaired participants | As 3, with a comparison condition (white cane alone, device switched off, or another aid) |
 | U1 Participants in the human trial | No human trial | Number of participants not stated, or 1 to 4 | 5 to 9 | 10 or more | |
 | U2 Repetition | No human trial | One trial per participant or not stated | Repeated trials per participant reported | | |
 
+AIL describes the device trial as reported, whether or not the participants were exposed to the ground-plane hazard in that trial. 'Affected persons' in a study of visually impaired users is read as visually impaired participants.
+
 Also extracted: total participants (n), visually impaired participants (n), trials per participant.
+
+## Scoring rule for items reported in tables and figures
+
+A level of D1 to D4 is credited when the text of the study states or describes content at that level, including a sentence or caption stating that a table or figure gives the result. Values that appear only inside tables or figures that were not available in the extracted text are not read.
 
 ## Scores used in analysis
 

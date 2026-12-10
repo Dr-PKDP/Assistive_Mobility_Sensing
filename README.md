@@ -2,6 +2,8 @@
 
 Data, coding manual and analysis code for the study-level assessment in *Sensing Technologies for Ground-Plane Hazard Detection for Visually Impaired Pedestrians* (Sections 3 and 5 and the Supplementary Material).
 
+Screening, eligibility assessment and coding were carried out by separate sessions of a large language model that received the written protocol and coding manual; the sessions are labelled rater A, rater B and the third rater in the data files. No human coder took part.
+
 ## Contents
 
 ```
@@ -23,13 +25,14 @@ data/
   ratings_consensus.csv Codes after consensus
 scripts/
   common.py            Item ranges, data loading, weighted kappa, Gwet's AC2, bootstrap
+  00_prisma_counts.py  Flow counts for Figure 1, from the search and coding files
   01_reliability.py    Inter-rater agreement on pre-consensus codes
   02_corpus_analysis.py Item distributions, associations with Holm correction,
                        positive control, sensitivity analyses
-  03_figures.py        Figures 3 and 4 (SVG)
+  03_figures.py        Figures 3 and 4 (SVG: fig3_item_profile, fig4_modality_year_integration)
   04_tables.py         Modality profile and study-level tables
-  05_prisma_flow.py    Figure 1, PRISMA 2020 flow diagram (SVG)
-  06_fig_architecture.py Figure 2, studies by modality and architecture level (SVG)
+  05_prisma_flow.py    Figure 1, PRISMA 2020 flow diagram (SVG: fig1_prisma_flow)
+  06_fig_architecture.py Figure 2, studies by modality and architecture level (SVG: fig2_architecture_matrix)
 results/               Tables written by the scripts
 figures/               Figures written by the scripts
 ```
@@ -39,6 +42,7 @@ figures/               Figures written by the scripts
 ```bash
 pip install -r requirements.txt
 cd scripts
+python 00_prisma_counts.py
 python 01_reliability.py
 python 02_corpus_analysis.py
 python 03_figures.py
