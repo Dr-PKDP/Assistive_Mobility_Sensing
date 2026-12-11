@@ -1,19 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 484" width="620" height="484" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" fill="black">
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="black"/></marker></defs>
-<rect x="20" y="10" width="300" height="76" fill="white" stroke="black" stroke-width="1"/>
-<text x="170.0" y="25.5" text-anchor="middle" font-weight="bold">Records identified</text>
-<text x="170.0" y="38.5" text-anchor="middle">IEEE Xplore (n = 430)</text>
-<text x="170.0" y="51.5" text-anchor="middle">PubMed (n = 113)</text>
-<text x="170.0" y="64.5" text-anchor="middle">OpenAlex (n = 515)</text>
-<text x="170.0" y="77.5" text-anchor="middle">Reports from earlier searches (n = 47)</text>
-<rect x="350" y="10" width="250" height="76" fill="white" stroke="black" stroke-width="1"/>
-<text x="475.0" y="45.0" text-anchor="middle" font-weight="bold">Duplicates removed</text>
-<text x="475.0" y="58.0" text-anchor="middle">(n = 161)</text>
-<line x1="320" y1="41" x2="350" y2="41" stroke="black" stroke-width="1" marker-end="url(#a)"/>
+<rect x="20" y="10" width="300" height="90" fill="white" stroke="black" stroke-width="1"/>
+<text x="170.0" y="26.0" text-anchor="middle" font-weight="bold">Records identified</text>
+<text x="170.0" y="39.0" text-anchor="middle">IEEE Xplore (n = 430)</text>
+<text x="170.0" y="52.0" text-anchor="middle">PubMed (n = 113)</text>
+<text x="170.0" y="65.0" text-anchor="middle">OpenAlex (n = 515)</text>
+<text x="170.0" y="78.0" text-anchor="middle">Reports from earlier searches (n = 47)</text>
+<text x="170.0" y="91.0" text-anchor="middle">Reports supplied by the authors (n = 2)</text>
+<rect x="350" y="10" width="250" height="90" fill="white" stroke="black" stroke-width="1"/>
+<text x="475.0" y="52.0" text-anchor="middle" font-weight="bold">Duplicates removed</text>
+<text x="475.0" y="65.0" text-anchor="middle">(n = 161)</text>
+<line x1="320" y1="48" x2="350" y2="48" stroke="black" stroke-width="1" marker-end="url(#a)"/>
 <rect x="20" y="114" width="300" height="40" fill="white" stroke="black" stroke-width="1"/>
 <text x="170.0" y="131.0" text-anchor="middle" font-weight="bold">Records screened on title and abstract</text>
 <text x="170.0" y="144.0" text-anchor="middle">(n = 944)</text>
-<line x1="170.0" y1="86" x2="170.0" y2="114" stroke="black" stroke-width="1" marker-end="url(#a)"/>
+<line x1="170.0" y1="100" x2="170.0" y2="114" stroke="black" stroke-width="1" marker-end="url(#a)"/>
 <rect x="350" y="114" width="250" height="40" fill="white" stroke="black" stroke-width="1"/>
 <text x="475.0" y="131.0" text-anchor="middle" font-weight="bold">Excluded on title and abstract</text>
 <text x="475.0" y="144.0" text-anchor="middle">(n = 668)</text>
@@ -23,31 +24,32 @@
 <text x="170.0" y="214.5" text-anchor="middle">(n = 247)</text>
 <text x="170.0" y="227.5" text-anchor="middle">Earlier-search records passed directly (n = 29)</text>
 <line x1="170.0" y1="154" x2="170.0" y2="182" stroke="black" stroke-width="1" marker-end="url(#a)"/>
-<rect x="350" y="182" width="250" height="40" fill="white" stroke="black" stroke-width="1"/>
-<text x="475.0" y="199.0" text-anchor="middle" font-weight="bold">Excluded on abstract</text>
-<text x="475.0" y="212.0" text-anchor="middle">(n = 90)</text>
-<line x1="320" y1="202" x2="350" y2="202" stroke="black" stroke-width="1" marker-end="url(#a)"/>
+<rect x="350" y="182" width="250" height="58" fill="white" stroke="black" stroke-width="1"/>
+<text x="475.0" y="201.5" text-anchor="middle" font-weight="bold">Excluded before retrieval</text>
+<text x="475.0" y="214.5" text-anchor="middle">On abstract (n = 90)</text>
+<text x="475.0" y="227.5" text-anchor="middle">No verifiable DOI (n = 12)</text>
+<line x1="320" y1="211" x2="350" y2="211" stroke="black" stroke-width="1" marker-end="url(#a)"/>
 <rect x="20" y="268" width="300" height="40" fill="white" stroke="black" stroke-width="1"/>
 <text x="170.0" y="285.0" text-anchor="middle" font-weight="bold">Reports sought for retrieval</text>
-<text x="170.0" y="298.0" text-anchor="middle">(n = 186)</text>
+<text x="170.0" y="298.0" text-anchor="middle">(n = 176)</text>
 <line x1="170.0" y1="240" x2="170.0" y2="268" stroke="black" stroke-width="1" marker-end="url(#a)"/>
 <rect x="350" y="268" width="250" height="40" fill="white" stroke="black" stroke-width="1"/>
 <text x="475.0" y="285.0" text-anchor="middle" font-weight="bold">Reports not retrieved</text>
-<text x="475.0" y="298.0" text-anchor="middle">(n = 32)</text>
+<text x="475.0" y="298.0" text-anchor="middle">(n = 12)</text>
 <line x1="320" y1="288" x2="350" y2="288" stroke="black" stroke-width="1" marker-end="url(#a)"/>
 <rect x="20" y="336" width="300" height="40" fill="white" stroke="black" stroke-width="1"/>
 <text x="170.0" y="353.0" text-anchor="middle" font-weight="bold">Reports assessed for eligibility</text>
-<text x="170.0" y="366.0" text-anchor="middle">(n = 154)</text>
+<text x="170.0" y="366.0" text-anchor="middle">(n = 164)</text>
 <line x1="170.0" y1="308" x2="170.0" y2="336" stroke="black" stroke-width="1" marker-end="url(#a)"/>
 <rect x="350" y="336" width="250" height="90" fill="white" stroke="black" stroke-width="1"/>
-<text x="475.0" y="358.5" text-anchor="middle" font-weight="bold">Reports excluded (n = 41)</text>
-<text x="475.0" y="371.5" text-anchor="middle">No ground-plane hazard function (n = 37)</text>
+<text x="475.0" y="358.5" text-anchor="middle" font-weight="bold">Reports excluded (n = 45)</text>
+<text x="475.0" y="371.5" text-anchor="middle">No ground-plane hazard function (n = 41)</text>
 <text x="475.0" y="384.5" text-anchor="middle">No visually impaired user population (n = 2)</text>
 <text x="475.0" y="397.5" text-anchor="middle">Not a primary study (n = 1)</text>
 <text x="475.0" y="410.5" text-anchor="middle">Full text not in English (n = 1)</text>
 <line x1="320" y1="356" x2="350" y2="356" stroke="black" stroke-width="1" marker-end="url(#a)"/>
 <rect x="20" y="434" width="300" height="40" fill="white" stroke="black" stroke-width="1"/>
 <text x="170.0" y="451.0" text-anchor="middle" font-weight="bold">Studies included in the review</text>
-<text x="170.0" y="464.0" text-anchor="middle">(n = 113)</text>
+<text x="170.0" y="464.0" text-anchor="middle">(n = 119)</text>
 <line x1="170.0" y1="376" x2="170.0" y2="434" stroke="black" stroke-width="1" marker-end="url(#a)"/>
 </svg>

@@ -6,11 +6,11 @@ Each included study is coded independently by two raters from its full text. Rat
 
 | Field | Values | Rule |
 |---|---|---|
-| E1 Ground-plane function | Yes / No | Yes if the study implements or evaluates detection of at least one ground-plane hazard (pothole, bump, depression, drop-off, step-down, curb, uneven surface). Detection of frontal or overhead obstacles alone is No. |
+| E1 Ground-plane function | Yes / No | Yes if the study implements or evaluates detection of at least one ground-plane hazard (pothole, bump, depression, drop-off, step-down, curb, uneven surface). Detection of frontal or overhead obstacles alone is No. A report that names a ground-plane hazard without stating how it is detected (sensor placement and decision logic, a threshold, a trained class or another method) or reporting a test of its detection is No. |
 | E2 Stated user population | Yes / No | Yes if the study states that the system is designed for blind or visually impaired pedestrians. |
 | E3 Primary study | Yes / No | Yes if the study reports its own system or its own evaluation. Reviews and position papers are No. |
 
-A study is retained when E1, E2 and E3 are all Yes. Disagreement on any eligibility field is resolved before scoring.
+A report also needs a verifiable DOI before its full text is sought. A study is retained when E1, E2 and E3 are all Yes. Disagreement on any eligibility field is resolved before scoring.
 
 ## Part B. Descriptive extraction (not scored)
 

@@ -32,21 +32,23 @@ def arrow(x1, y1, x2, y2):
 
 LX, LW, RX, RW = 20, 300, 350, 250
 ident = g("Records identified: IEEE") + g("Records identified: PubMed") + g("Records identified: earlier") + g("Records identified: OpenAlex (")
-box(LX, 10, LW, 76, ["Records identified", f"IEEE Xplore (n = {g('Records identified: IEEE')})",
+box(LX, 10, LW, 90, ["Records identified", f"IEEE Xplore (n = {g('Records identified: IEEE')})",
                      f"PubMed (n = {g('Records identified: PubMed')})",
                      f"OpenAlex (n = {g('Records identified: OpenAlex (')})",
-                     f"Reports from earlier searches (n = {g('Records identified: earlier')})"], True)
-box(RX, 10, RW, 76, ["Duplicates removed", f"(n = {g('Duplicate')})"], True)
-arrow(LX + LW, 41, RX, 41)
+                     f"Reports from earlier searches (n = {g('Records identified: earlier')})",
+                     f"Reports supplied by the authors (n = {g('Reports supplied')})"], True)
+box(RX, 10, RW, 90, ["Duplicates removed", f"(n = {g('Duplicate')})"], True)
+arrow(LX + LW, 48, RX, 48)
 box(LX, 100, LW, 40, ["Records screened on title and abstract", f"(n = {g('Records screened')})"], True)
-arrow(LX + LW / 2, 72, LX + LW / 2, 100)
+arrow(LX + LW / 2, 86, LX + LW / 2, 100)
 box(RX, 100, RW, 40, ["Excluded on title and abstract", f"(n = {g('Records excluded at title')})"], True)
 arrow(LX + LW, 120, RX, 120)
 box(LX, 168, LW, 58, ["Records screened on abstract", f"(n = {g('Records assessed at abstract')})",
                       f"Earlier-search records passed directly (n = {g('Earlier-search')})"], True)
 arrow(LX + LW / 2, 140, LX + LW / 2, 168)
-box(RX, 168, RW, 40, ["Excluded on abstract", f"(n = {g('Records excluded at abstract')})"], True)
-arrow(LX + LW, 188, RX, 188)
+box(RX, 168, RW, 58, ["Excluded before retrieval", f"On abstract (n = {g('Records excluded at abstract')})",
+                      f"No verifiable DOI (n = {g('Reports removed')})"], True)
+arrow(LX + LW, 197, RX, 197)
 box(LX, 254, LW, 40, ["Reports sought for retrieval", f"(n = {g('Reports sought')})"], True)
 arrow(LX + LW / 2, 226, LX + LW / 2, 254)
 box(RX, 254, RW, 40, ["Reports not retrieved", f"(n = {g('Reports not retrieved')})"], True)

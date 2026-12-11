@@ -16,8 +16,9 @@ protocol/
 data/
   search/              Search strings and log (IEEE Xplore, PubMed, OpenAlex), retrieved records,
                        screening decisions of the two screeners at title and abstract level,
-                       screening protocols, the list of reports without a retrievable full text and
-                       the report excluded because its full text is not in English
+                       screening protocols, the reports removed before retrieval for lacking a verifiable DOI,
+                       the reports supplied by the authors, the list of reports without a retrievable
+                       full text and the report excluded because its full text is not in English
   coding_raw/          Batch files written by each coder and by the third coder (adjudication)
   studies.csv          Included studies with full reference and publication year
   ratings_template.csv Column layout for a rater's codes

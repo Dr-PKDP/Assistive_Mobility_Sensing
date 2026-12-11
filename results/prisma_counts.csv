@@ -10,11 +10,13 @@ Records excluded at title and abstract,668
 Records assessed at abstract level,247
 Earlier-search records carried to full-text assessment without further abstract screening,29
 Records excluded at abstract level,90
-Reports sought for retrieval,186
-Reports not retrieved,32
-Reports assessed for eligibility,154
-Reports excluded: no ground-plane hazard function (E1),37
+Reports removed before retrieval: no verifiable DOI,12
+Reports supplied by the authors (other methods),2
+Reports sought for retrieval,176
+Reports not retrieved,12
+Reports assessed for eligibility,164
+Reports excluded: no ground-plane hazard function (E1),41
 Reports excluded: no stated visually impaired user population (E2),2
 Reports excluded: not a primary study or evaluation (E3),1
 Reports excluded: full text not in English,1
-Studies included,113
+Studies included,119

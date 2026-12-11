@@ -10,13 +10,15 @@ ab = pd.read_csv(S / "abstract_screen_combined.csv", dtype=str, keep_default_na=
 nr = pd.read_csv(S / "reports_not_retrieved.csv", dtype=str, keep_default_na=False)
 cons = pd.read_csv(DATA / "ratings_consensus.csv", dtype=str, keep_default_na=False)
 lang = pd.read_csv(S / "reports_excluded_language.csv", dtype=str, keep_default_na=False)
+nodoi = pd.read_csv(S / "reports_removed_no_doi.csv", dtype=str, keep_default_na=False)
+sup = pd.read_csv(S / "reports_supplied.csv", dtype=str, keep_default_na=False)
 
 prev = "Earlier searches"
 src_n = lambda name: int((rec.source == name).sum())
 carried = int((ta[ta.TA_consensus == "Include"].source == prev).sum())
 abstract_level = int((ta[ta.TA_consensus == "Include"].source != prev).sum())
 assert abstract_level == len(ab)
-sought = int((ab.AB_consensus == "Include").sum()) + carried
+sought = int((ab.AB_consensus == "Include").sum()) + carried - len(nodoi) + len(sup)
 assessed = sought - len(nr)
 assert assessed == len(cons) + len(lang)
 e1 = int((cons.E1 == "No").sum())
@@ -36,6 +38,8 @@ rows = [
     ("Records assessed at abstract level", abstract_level),
     ("Earlier-search records carried to full-text assessment without further abstract screening", carried),
     ("Records excluded at abstract level", int((ab.AB_consensus == "Exclude").sum())),
+    ("Reports removed before retrieval: no verifiable DOI", len(nodoi)),
+    ("Reports supplied by the authors (other methods)", len(sup)),
     ("Reports sought for retrieval", sought),
     ("Reports not retrieved", len(nr)),
     ("Reports assessed for eligibility", assessed),
