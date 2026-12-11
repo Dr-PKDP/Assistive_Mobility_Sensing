@@ -11,9 +11,9 @@ nr = pd.read_csv(S / "reports_not_retrieved.csv", dtype=str, keep_default_na=Fal
 cons = pd.read_csv(DATA / "ratings_consensus.csv", dtype=str, keep_default_na=False)
 lang = pd.read_csv(S / "reports_excluded_language.csv", dtype=str, keep_default_na=False)
 nodoi = pd.read_csv(S / "reports_removed_no_doi.csv", dtype=str, keep_default_na=False)
-sup = pd.read_csv(S / "reports_supplied.csv", dtype=str, keep_default_na=False)
+sup = pd.read_csv(S / "reports_additional_search.csv", dtype=str, keep_default_na=False)
 
-prev = "Earlier searches"
+prev = "Preliminary searches"
 src_n = lambda name: int((rec.source == name).sum())
 carried = int((ta[ta.TA_consensus == "Include"].source == prev).sum())
 abstract_level = int((ta[ta.TA_consensus == "Include"].source != prev).sum())
@@ -29,17 +29,17 @@ included = int(((cons.E1 == "Yes") & (cons.E2 == "Yes") & (cons.E3 == "Yes")).su
 rows = [
     ("Records identified: IEEE Xplore", int((rec.source == "IEEE Xplore").sum())),
     ("Records identified: PubMed", int((rec.source == "PubMed").sum())),
-    ("Records identified: earlier searches", int((rec.source == prev).sum())),
+    ("Records identified: preliminary searches", int((rec.source == prev).sum())),
     ("Records identified: OpenAlex (all publishers, including ACM-published records)", src_n("OpenAlex")),
     ("Records identified: OpenAlex records published by ACM", int(rec[(rec.source == "OpenAlex") & rec.doi_or_url.str.contains("doi.org/10.1145/")].shape[0])),
     ("Duplicate records removed", int((rec.duplicate_of != "").sum())),
     ("Records screened (title and abstract)", len(ta)),
     ("Records excluded at title and abstract", int((ta.TA_consensus == "Exclude").sum())),
     ("Records assessed at abstract level", abstract_level),
-    ("Earlier-search records carried to full-text assessment without further abstract screening", carried),
+    ("Preliminary-search records carried to full-text assessment without further abstract screening", carried),
     ("Records excluded at abstract level", int((ab.AB_consensus == "Exclude").sum())),
     ("Reports removed before retrieval: no verifiable DOI", len(nodoi)),
-    ("Reports supplied by the authors (other methods)", len(sup)),
+    ("Reports identified through additional searching (other methods)", len(sup)),
     ("Reports sought for retrieval", sought),
     ("Reports not retrieved", len(nr)),
     ("Reports assessed for eligibility", assessed),

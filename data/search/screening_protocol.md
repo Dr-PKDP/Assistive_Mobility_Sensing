@@ -1,6 +1,6 @@
 # Title and abstract screening protocol
 
-Input: data/search/screening_input.csv (record_id, source, title, year, venue, abstract; abstract is empty for IEEE Xplore records and for records from the earlier searches).
+Input: the record list (record_id, source, title, year, venue, abstract; abstract is empty for IEEE Xplore records and for records from the preliminary searches).
 
 Screen every record on the title and, where present, the abstract. Decide Include, Exclude or Unsure.
 

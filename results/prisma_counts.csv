@@ -1,17 +1,17 @@
 stage,n
 Records identified: IEEE Xplore,430
 Records identified: PubMed,113
-Records identified: earlier searches,47
+Records identified: preliminary searches,47
 "Records identified: OpenAlex (all publishers, including ACM-published records)",515
 Records identified: OpenAlex records published by ACM,6
 Duplicate records removed,161
 Records screened (title and abstract),944
 Records excluded at title and abstract,668
 Records assessed at abstract level,247
-Earlier-search records carried to full-text assessment without further abstract screening,29
+Preliminary-search records carried to full-text assessment without further abstract screening,29
 Records excluded at abstract level,90
 Reports removed before retrieval: no verifiable DOI,18
-Reports supplied by the authors (other methods),2
+Reports identified through additional searching (other methods),2
 Reports sought for retrieval,170
 Reports not retrieved,12
 Reports assessed for eligibility,158
