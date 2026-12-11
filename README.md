@@ -1,6 +1,6 @@
 # Assistive Mobility Sensing: study-level assessment data and code
 
-Data, coding manual and analysis code for the study-level assessment in *Sensing Technologies for Ground-Plane Hazard Detection for Visually Impaired Pedestrians* (Sections 3 and 5 and the Supplementary Material).
+Data, coding manual and analysis code for the study-level assessment in *Ground-Plane Hazard Detection for Visually Impaired Pedestrians: A Systematic Review of Sensing Modalities, Device Integration and Validation Reporting* (Sections 3 and 5).
 
 Screening, eligibility assessment and coding were carried out by separate sessions of a large language model that received the written protocol and coding manual; the sessions are labelled rater A, rater B and the third rater in the data files. No human coder took part.
 

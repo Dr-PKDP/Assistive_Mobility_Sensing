@@ -60,7 +60,6 @@ Chai2020,2020,LiDAR,,"Body-worn (head, chest, waist)",Speech,Microcontroller,2,2
 Busaeed2022,2022,LiDAR,Ultrasonic,Glasses,Combined,Smartphone,2,2.0,2.0,2.0,3.0,1.0,3.0,9.0,1.0,1.0,2.0,4.0,0.0
 Bala2023,2023,LiDAR,"Camera (monocular, stereo or RGB-D)","Body-worn (head, chest, waist)",Combined,Microcontroller,0,1.0,3.0,1.0,1.0,0.0,0.0,2.0,1.0,2.0,3.0,1.0,1.0
 Katayama2023,2023,LiDAR,,"Body-worn (head, chest, waist)",Vibrotactile,Smartphone,2,3.0,2.0,1.0,1.0,2.0,1.0,5.0,1.0,2.0,3.0,1.0,0.0
-Cai2024,2024,LiDAR,,"None (bench rig, vehicle-mounted or dataset only)",Not implemented,Single-board computer,2,3.0,0.0,1.0,3.0,1.0,1.0,6.0,0.0,0.0,0.0,0.0,0.0
 I0032,2025,LiDAR,,Handheld or smartphone,Combined,Not reported,0,2.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
 Herdt2026,2026,LiDAR,,Handheld or smartphone,Combined,Smartphone,2,3.0,2.0,2.0,3.0,3.0,3.0,11.0,1.0,2.0,3.0,1.0,0.0
 Herdt2026thesis,2026,LiDAR,"Camera (monocular, stereo or RGB-D)",Handheld or smartphone,Combined,Smartphone,2,3.0,2.0,1.0,3.0,3.0,3.0,10.0,1.0,1.0,2.0,,0.0
@@ -72,7 +71,6 @@ I0028,2016,Ultrasonic,,"Body-worn (head, chest, waist)",Combined,Smartphone,0,2.
 I0051,2016,Ultrasonic,"Camera (monocular, stereo or RGB-D)","Body-worn (head, chest, waist)",Combined,Microcontroller,2,2.0,2.0,1.0,3.0,2.0,1.0,7.0,2.0,1.0,3.0,5.0,0.0
 Murali2016,2016,Ultrasonic,,Cane,Combined,Microcontroller,NR,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 P0025,2016,Ultrasonic,,Cane,Vibrotactile,Single-board computer,0,1.0,3.0,1.0,1.0,1.0,1.0,4.0,2.0,2.0,4.0,9.0,5.0
-Radhika2016,2016,Ultrasonic,Infrared or near-infrared laser,Cane,Combined,Microcontroller,NR,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 I0280,2017,Ultrasonic,,Glasses,Vibrotactile,Microcontroller,2,2.0,2.0,0.0,1.0,2.0,1.0,4.0,1.0,1.0,2.0,,0.0
 Patel2017,2017,Ultrasonic,"Camera (monocular, stereo or RGB-D)",Cane,Combined,Smartphone,NR,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 Razavi2017,2017,Ultrasonic,,"Body-worn (head, chest, waist)",Audio tone,Microcontroller,0,2.0,2.0,0.0,1.0,0.0,1.0,2.0,1.0,1.0,2.0,,
@@ -82,8 +80,6 @@ I0183,2018,Ultrasonic,"Camera (monocular, stereo or RGB-D)",Cane,Combined,Microc
 Khan2018,2018,Ultrasonic,,Handheld or smartphone,Audio tone,Microcontroller,NR,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 Sen2018,2018,Ultrasonic,,"Body-worn (head, chest, waist)",Audio tone,Not reported,NR,2.0,1.0,0.0,1.0,1.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0
 Sharma2018,2018,Ultrasonic,,Cane,Combined,Microcontroller,0,1.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
-Singh2018,2018,Ultrasonic,,Cane,Speech,Microcontroller,NR,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-Vanitha2018,2018,Ultrasonic,"Camera (monocular, stereo or RGB-D)",Cane,Speech,Single-board computer,NR,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 Bharatia2019,2019,Ultrasonic,"Camera (monocular, stereo or RGB-D)",Cane,Combined,Microcontroller,NR,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 Chun2019,2019,Ultrasonic,,"Body-worn (head, chest, waist)",Not implemented,Not reported,2,2.0,2.0,1.0,3.0,2.0,2.0,8.0,1.0,2.0,3.0,,0.0
 Gopi2019,2019,Ultrasonic,"Camera (monocular, stereo or RGB-D)",Cane,Speech,Single-board computer,NR,1.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
@@ -91,9 +87,7 @@ I0005,2019,Ultrasonic,,Handheld or smartphone,Combined,Microcontroller,NR,1.0,1.
 I0043,2019,Ultrasonic,,Cane,Audio tone,Microcontroller,2,1.0,2.0,0.0,1.0,1.0,0.0,2.0,1.0,1.0,2.0,,
 I0068,2019,Ultrasonic,,Cane,Audio tone,Microcontroller,0,1.0,2.0,0.0,1.0,0.0,1.0,2.0,1.0,1.0,2.0,,0.0
 Ray2019,2019,Ultrasonic,,Cane,Speech,Microcontroller,2,2.0,1.0,0.0,3.0,1.0,1.0,5.0,0.0,0.0,0.0,0.0,0.0
-GhanaShyam2020,2020,Ultrasonic,Infrared or near-infrared laser,Cane,Combined,Microcontroller,NR,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 Islam2020,2020,Ultrasonic,"Camera (monocular, stereo or RGB-D)",Glasses,Speech,Single-board computer,1,2.0,3.0,2.0,0.0,2.0,2.0,6.0,3.0,1.0,4.0,16.0,16.0
-Phadnis2020,2020,Ultrasonic,,Cane,Speech,Microcontroller,NR,2.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
 Singh2020,2020,Ultrasonic,,Cane,Vibrotactile,Microcontroller,1,2.0,2.0,1.0,3.0,1.0,1.0,6.0,3.0,2.0,5.0,40.0,0.0
 Yadav2020,2020,Ultrasonic,"Camera (monocular, stereo or RGB-D)",Cane,Speech,Single-board computer,NR,2.0,1.0,0.0,1.0,0.0,1.0,2.0,0.0,0.0,0.0,0.0,0.0
 I0045,2021,Ultrasonic,,Cane,Vibrotactile,Microcontroller,2,1.0,2.0,0.0,1.0,2.0,1.0,4.0,1.0,1.0,2.0,,0.0

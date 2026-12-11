@@ -35,8 +35,7 @@ ident = g("Records identified: IEEE") + g("Records identified: PubMed") + g("Rec
 box(LX, 10, LW, 90, ["Records identified", f"IEEE Xplore (n = {g('Records identified: IEEE')})",
                      f"PubMed (n = {g('Records identified: PubMed')})",
                      f"OpenAlex (n = {g('Records identified: OpenAlex (')})",
-                     f"Reports from earlier searches (n = {g('Records identified: earlier')})",
-                     f"Reports supplied by the authors (n = {g('Reports supplied')})"], True)
+                     f"Reports from earlier searches (n = {g('Records identified: earlier')})"], True)
 box(RX, 10, RW, 90, ["Duplicates removed", f"(n = {g('Duplicate')})"], True)
 arrow(LX + LW, 48, RX, 48)
 box(LX, 100, LW, 40, ["Records screened on title and abstract", f"(n = {g('Records screened')})"], True)
@@ -49,12 +48,13 @@ arrow(LX + LW / 2, 140, LX + LW / 2, 168)
 box(RX, 168, RW, 58, ["Excluded before retrieval", f"On abstract (n = {g('Records excluded at abstract')})",
                       f"No verifiable DOI (n = {g('Reports removed')})"], True)
 arrow(LX + LW, 197, RX, 197)
-box(LX, 254, LW, 40, ["Reports sought for retrieval", f"(n = {g('Reports sought')})"], True)
+box(LX, 254, LW, 52, ["Reports sought for retrieval", f"(n = {g('Reports sought')})",
+                      f"Includes reports supplied by the authors (n = {g('Reports supplied')})"], True)
 arrow(LX + LW / 2, 226, LX + LW / 2, 254)
 box(RX, 254, RW, 40, ["Reports not retrieved", f"(n = {g('Reports not retrieved')})"], True)
 arrow(LX + LW, 274, RX, 274)
 box(LX, 322, LW, 40, ["Reports assessed for eligibility", f"(n = {g('Reports assessed')})"], True)
-arrow(LX + LW / 2, 294, LX + LW / 2, 322)
+arrow(LX + LW / 2, 306, LX + LW / 2, 322)
 box(RX, 322, RW, 90, ["Reports excluded (n = %d)" % (g('Reports excluded: no ground') + g('Reports excluded: no stated') + g('Reports excluded: not a') + g('Reports excluded: full text')),
                       f"No ground-plane hazard function (n = {g('Reports excluded: no ground')})",
                       f"No visually impaired user population (n = {g('Reports excluded: no stated')})",
