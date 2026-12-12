@@ -1,0 +1,6 @@
+test,n,rho_min,rho_max,p_holm_min,p_holm_max
+A1 ASS vs DVR,110,0.5704,0.5717,3.444e-10,3.873e-10
+A2 ASS vs AIL,110,-0.1,-0.05746,0.8956,1
+A3a year vs ASS,110,0.05071,0.06341,1,1
+A3b year vs DVR,110,0.1266,0.1479,0.4925,0.7496
+A3c year vs AIL,110,-0.01556,0.01408,1,1

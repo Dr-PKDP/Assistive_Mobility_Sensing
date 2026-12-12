@@ -144,6 +144,24 @@ def main():
         rho, p = stats.spearmanr(sub["ASS"], sub["DVR"])
         lo, hi = bootstrap_ci(spearman, [sub["ASS"].to_numpy(), sub["DVR"].to_numpy()], n_boot=10000, seed=3)
         sens.append(dict(analysis=f"S3 A1 without {mod}", n=len(sub), rho=rho, ci_lo=lo, ci_hi=hi, p=p))
+    # S4: one report of each pair that shares an evaluation, in all eight combinations
+    from itertools import product
+    pairs = [("Silva2025", "I0051"), ("Herdt2026", "Herdt2026thesis"), ("P0010", "Stahl2022")]
+    plan4 = [("A1 ASS vs DVR", "ASS", "DVR"), ("A2 ASS vs AIL", "ASS", "AIL"),
+             ("A3a year vs ASS", "year", "ASS"), ("A3b year vs DVR", "year", "DVR"),
+             ("A3c year vs AIL", "year", "AIL")]
+    rows4 = []
+    for combo in product(*pairs):
+        sub = df.drop(index=[i for pr in pairs for i in pr if i not in combo])
+        res = [stats.spearmanr(sub[x], sub[y]) for _, x, y in plan4]
+        ph = holm(np.array([r[1] for r in res]))
+        for (lab, _, _), r, h in zip(plan4, res, ph):
+            rows4.append(dict(test=lab, n=len(sub), rho=r[0], p=r[1], p_holm=h))
+    rows4 = pd.DataFrame(rows4)
+    dup = rows4.groupby("test", sort=False).agg(n=("n", "first"), rho_min=("rho", "min"), rho_max=("rho", "max"),
+                                                p_holm_min=("p_holm", "min"), p_holm_max=("p_holm", "max")).reset_index()
+    dup.to_csv(RESULTS / "sensitivity_duplicates.csv", index=False, float_format="%.4g")
+    print(dup.round(3).to_string(index=False))
     sens = pd.DataFrame(sens)
     sens.to_csv(RESULTS / "sensitivity.csv", index=False, float_format="%.4g")
     print(sens.round(3).to_string(index=False))
