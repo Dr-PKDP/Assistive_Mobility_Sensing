@@ -11,7 +11,7 @@ RESULTS = ROOT / "results"
 
 # Scored items and their admissible ranges (codebook Parts C to E).
 ITEMS = {
-    "ASS": (1, 4),
+    "ARL": (1, 4),
     "AIL": (0, 4),
     "D1": (0, 2),
     "D2": (0, 3),

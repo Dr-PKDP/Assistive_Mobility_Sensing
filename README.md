@@ -8,7 +8,7 @@ Screening, eligibility assessment and coding were carried out by separate sessio
 
 ```
 protocol/
-  codebook.md          Coding manual: eligibility, descriptive fields, architecture level (ASS),
+  codebook.md          Coding manual: eligibility, descriptive fields, architecture level (ARL),
                        detection-level items (D1 to D4), assistive integration level (AIL)
                        and user-level items (U1, U2)
   analysis_plan.md     Analyses fixed before coding, including the positive control

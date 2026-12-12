@@ -99,9 +99,9 @@ def main():
 
     # Associations A1 to A3 with Holm correction
     tests = [
-        association(df, "ASS", "DVR", "A1 ASS vs DVR"),
-        association(df, "ASS", "AIL", "A2 ASS vs AIL"),
-        association(df, "year", "ASS", "A3a year vs ASS"),
+        association(df, "ARL", "DVR", "A1 ARL vs DVR"),
+        association(df, "ARL", "AIL", "A2 ARL vs AIL"),
+        association(df, "year", "ARL", "A3a year vs ARL"),
         association(df, "year", "DVR", "A3b year vs DVR"),
         association(df, "year", "AIL", "A3c year vs AIL"),
     ]
@@ -111,8 +111,8 @@ def main():
     print(assoc.round(3).to_string(index=False), "\n")
 
     # Positive control for each planned test
-    plan = [("A1 ASS vs DVR", "ASS", "DVR"), ("A2 ASS vs AIL", "ASS", "AIL"),
-            ("A3a year vs ASS", "year", "ASS"), ("A3b year vs DVR", "year", "DVR"),
+    plan = [("A1 ARL vs DVR", "ARL", "DVR"), ("A2 ARL vs AIL", "ARL", "AIL"),
+            ("A3a year vs ARL", "year", "ARL"), ("A3b year vs DVR", "year", "DVR"),
             ("A3c year vs AIL", "year", "AIL")]
     pc = positive_control(df, plan, assoc["p"].to_numpy())
     pc.to_csv(RESULTS / "positive_control.csv", index=False, float_format="%.3f")
@@ -136,19 +136,19 @@ def main():
         sens.append(dict(analysis=f"S1 U1 top level from {cut} participants", n=len(df),
                          mean_UVR=float(np.mean(u1_alt + df["U2"]))))
     dev = df[df["AIL"] >= 1]
-    s2 = association(dev, "ASS", "DVR", "S2 A1 in AIL>=1")
+    s2 = association(dev, "ARL", "DVR", "S2 A1 in AIL>=1")
     sens.append(dict(analysis=s2["test"], n=s2["n"], rho=s2["rho"], ci_lo=s2["ci_lo"],
                      ci_hi=s2["ci_hi"], p=s2["p"]))
     for mod in sorted(df["B1"].unique()):
         sub = df[df["B1"] != mod]
-        rho, p = stats.spearmanr(sub["ASS"], sub["DVR"])
-        lo, hi = bootstrap_ci(spearman, [sub["ASS"].to_numpy(), sub["DVR"].to_numpy()], n_boot=10000, seed=3)
+        rho, p = stats.spearmanr(sub["ARL"], sub["DVR"])
+        lo, hi = bootstrap_ci(spearman, [sub["ARL"].to_numpy(), sub["DVR"].to_numpy()], n_boot=10000, seed=3)
         sens.append(dict(analysis=f"S3 A1 without {mod}", n=len(sub), rho=rho, ci_lo=lo, ci_hi=hi, p=p))
     # S4: one report of each pair that shares an evaluation, in all eight combinations
     from itertools import product
     pairs = [("Silva2025", "I0051"), ("Herdt2026", "Herdt2026thesis"), ("P0010", "Stahl2022")]
-    plan4 = [("A1 ASS vs DVR", "ASS", "DVR"), ("A2 ASS vs AIL", "ASS", "AIL"),
-             ("A3a year vs ASS", "year", "ASS"), ("A3b year vs DVR", "year", "DVR"),
+    plan4 = [("A1 ARL vs DVR", "ARL", "DVR"), ("A2 ARL vs AIL", "ARL", "AIL"),
+             ("A3a year vs ARL", "year", "ARL"), ("A3b year vs DVR", "year", "DVR"),
              ("A3c year vs AIL", "year", "AIL")]
     rows4 = []
     for combo in product(*pairs):

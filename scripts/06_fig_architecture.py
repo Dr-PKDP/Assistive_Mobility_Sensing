@@ -24,7 +24,7 @@ def main():
     for i, m in enumerate(MODALITIES):
         sub = df[df["B1"] == m]
         for lvl in range(1, 5):
-            counts[i, lvl - 1] = int((sub["ASS"] == lvl).sum())
+            counts[i, lvl - 1] = int((sub["ARL"] == lvl).sum())
     fig, ax = plt.subplots(figsize=(6.3, 2.5))
     ax.imshow(counts, cmap="Blues", vmin=0, vmax=counts.max() * 1.6, aspect="auto")
     for i in range(4):

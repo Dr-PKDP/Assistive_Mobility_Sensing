@@ -1,4 +1,4 @@
-study_id,year,B1,B2,B3,B4,B5,B9,ASS,AIL,D1,D2,D3,D4,DVR,U1,U2,UVR,participants_total,participants_vi
+study_id,year,B1,B2,B3,B4,B5,B9,ARL,AIL,D1,D2,D3,D4,DVR,U1,U2,UVR,participants_total,participants_vi
 I0122,2015,"Camera (monocular, stereo or RGB-D)",,"None (bench rig, vehicle-mounted or dataset only)",Audio tone,Desktop or offline processing,2,3.0,3.0,1.0,3.0,2.0,1.0,7.0,1.0,1.0,2.0,,
 I0127,2015,"Camera (monocular, stereo or RGB-D)",,"None (bench rig, vehicle-mounted or dataset only)",Audio tone,Desktop or offline processing,2,3.0,1.0,1.0,3.0,2.0,1.0,7.0,0.0,0.0,0.0,0.0,0.0
 P0099,2015,"Camera (monocular, stereo or RGB-D)",,"Body-worn (head, chest, waist)",Speech,Desktop or offline processing,2,3.0,4.0,1.0,3.0,3.0,2.0,9.0,3.0,1.0,4.0,41.0,3.0

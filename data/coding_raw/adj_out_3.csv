@@ -1,7 +1,7 @@
 study_id,field,A,B,consensus,quote_or_location,rationale
 Busaeed2022,B6,< USD 80 (2022),< USD 80 for sensors and microcontroller board (year not stated; paper 2022),< USD 80 for sensors and microcontroller board (year not stated),"Abstract: ""off-the-shelf sensors and a microcontroller board costing less than USD 80""",The paper gives the amount and scope but no year; the year is recorded as not stated rather than inferred from publication date.
 VeeraBabu2024,D2,0,1,0,"Sec III: ""Thorough testing and calibration verify the accuracy"" with no data",Part D scores the reported evaluation and the paper reports none; hazard types named in the design description do not create tested hazards.
-P0025,B5,Single-board computer,Microcontroller,Single-board computer,"Sec 2: ""controlled by a compact-RIO module (National Instrument Inc.)""; Table 8 ATmega128 for light-weight ETA","The evaluated prototype runs on a compact-RIO embedded computer, which is not a microcontroller; the ATmega128 variant is described but not tested. Full review of E1-E3, B4, B9, ASS, AIL, U1, U2 found no other change."
+P0025,B5,Single-board computer,Microcontroller,Single-board computer,"Sec 2: ""controlled by a compact-RIO module (National Instrument Inc.)""; Table 8 ATmega128 for light-weight ETA","The evaluated prototype runs on a compact-RIO embedded computer, which is not a microcontroller; the ATmega128 variant is described but not tested. Full review of E1-E3, B4, B9, ARL, AIL, U1, U2 found no other change."
 Kuriakose2022,E1,Yes,No,No,"Sec 3.1: 15 classes incl. ""stairs""; Table 1 stairs 79.5%","Stairs is one generic object class among frontal obstacles, with no step-down, curb or drop-off detection implemented or evaluated; E1 rule lists specific ground-plane hazards."
 Kuriakose2022,B1,LiDAR,,,E1 No,Not coded because E1 is No.
 Kuriakose2022,B2,"Camera (monocular, stereo or RGB-D)",,,E1 No,Not coded because E1 is No.
@@ -10,7 +10,7 @@ Kuriakose2022,B4,Not implemented,,,E1 No,Not coded because E1 is No.
 Kuriakose2022,B5,Single-board computer,,,E1 No,Not coded because E1 is No.
 Kuriakose2022,B6,NR,,,E1 No,Not coded because E1 is No.
 Kuriakose2022,B9,2,,,E1 No,Not coded because E1 is No.
-Kuriakose2022,ASS,2,,,E1 No,Not coded because E1 is No.
+Kuriakose2022,ARL,2,,,E1 No,Not coded because E1 is No.
 Kuriakose2022,AIL,0,,,E1 No,Not coded because E1 is No.
 Kuriakose2022,participants_total,0,,,E1 No,Not coded because E1 is No.
 Kuriakose2022,participants_vi,0,,,E1 No,Not coded because E1 is No.
@@ -35,7 +35,7 @@ I0182,B4,Speech,,,E1 No,Not coded because E1 is No.
 I0182,B5,Single-board computer,,,E1 No,Not coded because E1 is No.
 I0182,B6,NR,,,E1 No,Not coded because E1 is No.
 I0182,B9,2,,,E1 No,Not coded because E1 is No.
-I0182,ASS,2,,,E1 No,Not coded because E1 is No.
+I0182,ARL,2,,,E1 No,Not coded because E1 is No.
 I0182,AIL,3,,,E1 No,Not coded because E1 is No.
 I0182,D1,0,,,E1 No,Not coded because E1 is No.
 I0182,D2,0,,,E1 No,Not coded because E1 is No.

@@ -27,7 +27,7 @@ A report also needs a verifiable DOI before its full text is sought. A study is 
 | B9 Scene complexity of the evaluation | 0 controlled setting with a single prepared surface; 1 one real pedestrian environment; 2 several real environments, or a real environment with pedestrians, clutter or mixed surfaces; NR if no evaluation |
 | B10 Conditions tested | Free text listing every lighting, weather and surface condition under which performance is reported |
 
-## Part C. Architecture level (ASS, 1 to 4)
+## Part C. Architecture level (ARL, 1 to 4)
 
 Assign the highest level that the detection pipeline reaches.
 

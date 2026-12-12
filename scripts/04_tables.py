@@ -20,7 +20,7 @@ def main():
     rows = []
     for mod, g in df.groupby("B1"):
         r = dict(modality=mod, n=len(g), year_median=g["year"].median(),
-                 ASS_median=g["ASS"].median(), AIL_median=g["AIL"].median(),
+                 ARL_median=g["ARL"].median(), AIL_median=g["AIL"].median(),
                  DVR_median=g["DVR"].median(), UVR_median=g["UVR"].median(),
                  cost_reported=int(reported(g["B6"]).sum()),
                  power_reported=int(reported(g["B7"]).sum()),
@@ -33,7 +33,7 @@ def main():
             r[f"B9:{k}"] = int(v)
         rows.append(r)
     allr = dict(modality="All", n=len(df), year_median=df["year"].median(),
-                ASS_median=df["ASS"].median(), AIL_median=df["AIL"].median(),
+                ARL_median=df["ARL"].median(), AIL_median=df["AIL"].median(),
                 DVR_median=df["DVR"].median(), UVR_median=df["UVR"].median(),
                 cost_reported=int(reported(df["B6"]).sum()),
                 power_reported=int(reported(df["B7"]).sum()),
@@ -48,7 +48,7 @@ def main():
     prof = pd.DataFrame(rows).fillna(0)
     prof.to_csv(RESULTS / "table_modality_profile.csv", index=False)
     print(prof.T.to_string(header=False))
-    cols = ["year", "B1", "B2", "B3", "B4", "B5", "B9", "ASS", "AIL", "D1", "D2", "D3", "D4", "DVR",
+    cols = ["year", "B1", "B2", "B3", "B4", "B5", "B9", "ARL", "AIL", "D1", "D2", "D3", "D4", "DVR",
             "U1", "U2", "UVR", "participants_total", "participants_vi"]
     df[cols].sort_values(["B1", "year"]).to_csv(RESULTS / "table_studies.csv")
 
