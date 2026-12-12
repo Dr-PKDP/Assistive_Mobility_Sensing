@@ -64,10 +64,10 @@ def modality_panels(df, path):
     a.set_xticks(years[::2])
     a.text(-0.08, 1.02, "(a)", transform=a.transAxes, fontweight="bold")
 
-    greys = plt.get_cmap("Greys")
+    ramp = plt.get_cmap("Purples")
     left = np.zeros(len(MODALITIES))
     for level in range(5):
-        b.barh(range(len(MODALITIES)), ail[level], left=left, color=greys(0.05 + 0.16 * level),
+        b.barh(range(len(MODALITIES)), ail[level], left=left, color=ramp(0.12 + 0.19 * level),
                edgecolor="black", linewidth=0.4, label=f"AIL {level}")
         left += ail[level].to_numpy()
     b.set_yticks(range(len(MODALITIES)), SHORT)
